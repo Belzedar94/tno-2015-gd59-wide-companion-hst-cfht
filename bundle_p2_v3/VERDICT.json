@@ -1,0 +1,406 @@
+{
+ "object": "2015 GD59",
+ "revision": "bundle_p2_v3 (revision 4), remediation after referee report ASTRA_R2",
+ "comoving_secondary_found": true,
+ "permanent_binding_shown": false,
+ "claims": [
+  {
+   "number": 1,
+   "claim": "A second source moves with 2015 GD59 in Hubble images of 2020 and CFHT images of 2016 and 2023, and its place relative to the primary changes along a curved path.",
+   "class": "A · E2 · [OBJ]",
+   "evidence": "E2: seen with two telescopes and in three seasons, control fields and artificial pairs under the same search rule, reserved data, simulated straight passages, a blind check inside the project. No confirmation from outside.",
+   "why_A_and_not_S": "One pair does not change the census of wide pairs or the measured completeness of the survey, and the widths of the other known pairs are listed as orbital sizes, not as projected distances. S would need a uniform comparison that this file does not have."
+  },
+  {
+   "number": 2,
+   "claim": "The two bodies are bound to each other for a long time.",
+   "class": "A · E1 · [OBJ]",
+   "evidence": "E1: closed orbits inside the Hill radius fit, and chance meetings this slow are very rare under the stated assumptions. An open path with gravity fits almost as well, so the positions alone do not show that the orbit is closed.",
+   "what_would_raise_it": "Positions in two more seasons that rule out open paths under both mass priors, or an outside confirmation of the binding itself."
+  }
+ ],
+ "separations": {
+  "Hubble 1 Jun 2020": {
+   "arcsec": 2.4419732421137588,
+   "position_angle_deg": 245.52297363738865,
+   "projected_km": 84427.32626591383
+  },
+  "CFHT 2016": {
+   "arcsec": 3.2002773874293045,
+   "E": -3.1314608537375985,
+   "N": 0.6600971731497759,
+   "frames": 10
+  },
+  "CFHT 16 Apr 2023": {
+   "arcsec": 1.967996054904635,
+   "E": -0.4889901587778185,
+   "N": -1.9062783366388683,
+   "frames": 25
+  }
+ },
+ "speed_at_infinity_limit_m_s": 2.12445068359375,
+ "the_same_with_the_mass_left_free_m_s": 2.12982177734375,
+ "meaning_of_the_speed_limit": "Largest speed at infinity of an open two-body path that the positions allow (chi2 up by 9, mass from the brightness). It is a number of this model. It is not a measured present speed and not a limit on it.",
+ "semimajor_axis_km_if_closed": {
+  "percentiles": [
+   2.5,
+   16,
+   50,
+   84,
+   97.5
+  ],
+  "mass_from_brightness": [
+   82873.19088182719,
+   89838.22310007956,
+   106354.37085252067,
+   145893.05548894408,
+   193556.88618923558
+  ],
+  "flat_log_mass": [
+   87109.42371420377,
+   101516.10472750526,
+   130283.86985844337,
+   163855.27286850833,
+   207189.3419506104
+  ]
+ },
+ "flux_ratio_F606W": [
+  0.156740326911311,
+  0.018936336960464772
+ ],
+ "limits": [
+  "An open path is not excluded. \"Bound\" is an inference.",
+  "The mass comes from the brightness (albedo 0.15 and 1 g/cm3 assumed, one sigma a factor 1.8).",
+  "The upper end of the semimajor axis comes from the rule that the far point stays inside the Hill radius.",
+  "The target was known when the uniform rule was written. Only the 2015 and 2016 search areas were fixed before those images were opened, in an internal file without an outside time stamp.",
+  "In 2023 the empty-field test gives 3 of 300; the limit is 3. Among the fields with as many frames as the target it gives 3 of 250 (1.2 per cent), which would not pass a limit of 1 per cent.",
+  "The control fields overlap and share the same exposures, so their counts are not independent and give no calibrated false-alarm rate.",
+  "The 100,000-year test includes only the Sun. One or two borderline orbits in 200 change their fate with rounding alone.",
+  "CFHT 2015 and DECam 2018 are too shallow, are reported separately and count for nothing here.",
+  "No earlier public report was found in a bounded search on 24 December 2026. The teams of Hubble program 15648 and CFHT program 23AP34 may know the pair without having published it.",
+  "No rank among known wide pairs is claimed."
+ ],
+ "gates": {
+  "hubble_moves_with_target": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "target": 11.458940140814189,
+    "sky": 2.2313311385385655,
+    "detector": 5.411112547161712
+   },
+   "rule": "searched without a starting place: one source only, S/N above 7 in the stack that follows the target and 1.5 times its S/N in the stacks that follow the sky and the detector"
+  },
+  "hubble_every_clean_frame": {
+   "claim": 1,
+   "pass": true,
+   "value": [
+    3.94415051329546,
+    4.1834930814149365,
+    6.184766503955032,
+    2.6648905144204247,
+    4.368162615485083,
+    4.893942964442955
+   ],
+   "rule": "S/N above 2 in every frame without a cosmic ray at the place, 5 frames or more"
+  },
+  "hubble_both_filters": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "F606W": 8.277225275329279,
+    "F814W": 6.939232990448196
+   },
+   "rule": "S/N above 3.5 in each filter"
+  },
+  "cfht2016_strongest_in_frozen_box": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "E": -3.1314608537375985,
+    "N": 0.6600971731497759,
+    "sn": 7.086075909779619,
+    "next_sn": 3.539449488869946,
+    "box": [
+     -4.727,
+     -1.5410000000000001,
+     0.0006999999999999784,
+     1.4969999999999999
+    ]
+   },
+   "rule": "promoted by the uniform rule (strongest peak from 1.2 to 5 arcsec, S/N 5 or more, 1.5 times the next one), inside the area fixed before the images were opened"
+  },
+  "cfht2016_no_background_source": {
+   "claim": 1,
+   "pass": true,
+   "value": [
+    -0.006553776845125476,
+    0.010114726682048544
+   ],
+   "rule": "light on other nights at the same sky places below 3 sigma or 20 per cent of the companion"
+  },
+  "cfht2016_empty_fields": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "all_fields": [
+     0,
+     300
+    ],
+    "eligible_fields": [
+     0,
+     294
+    ],
+    "same_number_of_frames_as_target": [
+     0,
+     179
+    ],
+    "target_sn": 7.086075909779619,
+    "target_static_max": 0.12238708138465881
+   },
+   "rule": "same search and promotion for target and fields: at most 1 per cent of all 300 empty fields, and at most 1 per cent of the eligible ones, are promoted with an S/N as high as the target, and the target is eligible and promoted itself. A working limit for counts, not a confidence level"
+  },
+  "cfht2023_strongest": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "E": -0.38333684405619045,
+    "N": -1.7337797210892205,
+    "sn": 6.194255540863082,
+    "next_sn": 2.439085170019849,
+    "static_max": 0.27047449350357056
+   },
+   "rule": "promoted by the uniform rule, and no frame with static light above 0.30 of the primary at the peak. The second half of this test is asked of the target only"
+  },
+  "cfht2023_empty_fields": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "all_fields": [
+     3,
+     300
+    ],
+    "eligible_fields": [
+     2,
+     274
+    ],
+    "same_number_of_frames_as_target": [
+     3,
+     250
+    ],
+    "target_sn": 6.194255540863082,
+    "target_static_max": 0.27047449350357056
+   },
+   "rule": "same search and promotion for target and fields: at most 1 per cent of all 300 empty fields, and at most 1 per cent of the eligible ones, are promoted with an S/N as high as the target, and the target is eligible and promoted itself. A working limit for counts, not a confidence level"
+  },
+  "cfht2023_moves_with_target": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "chi2_gain_of_free_motion": 3.478848547721064,
+    "relative": [
+     -0.10309013236922202,
+     0.03252528951646613
+    ],
+    "err": [
+     0.03398394739791534,
+     0.045956612561464584
+    ],
+    "target": [
+     -2.484509131692981,
+     0.8708333333380524
+    ],
+    "gain_comoving": 52.8029940908378,
+    "gain_sky_fixed": 1.0485815305340722
+   },
+   "rule": "a free motion relative to the target improves the fit by less than 11.8 in chi2 (3 sigma, 2 numbers), and a source fixed on the sky fits worse by more than 25"
+  },
+  "reserved_data": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "nights_2016": 10,
+    "sn_2016": 7.151863483734149,
+    "halves_2023": [
+     [
+      0.18884093760297063,
+      0.034833551343030025
+     ],
+     [
+      0.2738380603635701,
+      0.04026956445478299
+     ],
+     [
+      0.18432556895976424,
+      0.04251660452387159
+     ]
+    ]
+   },
+   "rule": "place found without the reserved data, flux then read in them: 2016 night by night, all promoted and all positive, together above 5 sigma; 2023 raw frames divided into two halves before any step, each half above 3 sigma at the place given by the other half, the second half also without its cosmic-ray frame"
+  },
+  "planted_pairs_located": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "2016": {
+     "located": 283,
+     "located_and_promoted": 226,
+     "planted": 300
+    },
+    "2023": {
+     "located": 274,
+     "located_and_promoted": 150,
+     "planted": 300
+    }
+   },
+   "rule": "artificial pairs added to the raw frames: the strongest peak lies within 0.35 arcsec of the true place in 80 per cent or more, all fields counted. This tests the place only; fewer pairs are also promoted"
+  },
+  "star_controls": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "2016": 0.00010109333763979064,
+    "2023": 0.00764358508364714
+   },
+   "rule": "flux at the companion offset from field stars below 20 per cent of the companion"
+  },
+  "same_flux_ratio": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "ratios": [
+     [
+      0.156740326911311,
+      0.018936336960464772
+     ],
+     [
+      0.17200236360057441,
+      0.02375276304615903
+     ],
+     [
+      0.15642398301948907,
+      0.025520006121485007
+     ]
+    ],
+    "chi2": 0.2972529127001809,
+    "dof": 2
+   },
+   "rule": "F606W 2020, CFHT 2016 and CFHT 2023 agree (chi2 below 9.2 for 2 degrees of freedom)"
+  },
+  "unrelated_neighbour_rejected": {
+   "claim": 1,
+   "pass": true,
+   "value": {
+    "straight_line": 41.44543057914565,
+    "closed_orbit": 0.6096847666875356,
+    "simulated_straight_lines": 400,
+    "as_high": 0
+   },
+   "rule": "a body that passes in a straight line (three dimensions, parallax included, 6 numbers) fits worse than a closed orbit (7 numbers) by more than 16 in chi2, and none of 400 simulated straight passages gives such a difference or such a chi2"
+  },
+  "bound_orbit_fits": {
+   "claim": 2,
+   "pass": true,
+   "value": {
+    "chi2": 0.6096847666875356,
+    "dof": 3,
+    "mass_term": 0.016472159570607436,
+    "far_point_over_hill": 0.3592695362838972,
+    "simulated_closed_as_high": 363
+   },
+   "rule": "a closed orbit with its far point inside the Hill radius (tested for both mass rules): chi2 below 11.3 for 3 degrees of freedom"
+  },
+  "inside_hill_sphere": {
+   "claim": 2,
+   "pass": true,
+   "value": {
+    "projected_2020_over_hill": [
+     0.19080735019299064,
+     0.22939930570061562,
+     0.27792360372649066,
+     0.3367121329003749,
+     0.40481422455788035
+    ],
+    "largest_projected_2016_over_hill": [
+     0.2526778515591547,
+     0.3037834950014553,
+     0.36804210642912266,
+     0.44589319147880874,
+     0.5360778211028684
+    ]
+   },
+   "rule": "projected distance over the Hill radius, from the mass prior alone and before any orbit fit: 97.5th percentile below 1 in 2020 and in 2016"
+  },
+  "slow_passage_by_chance": {
+   "claim": 2,
+   "pass": true,
+   "value": {
+    "speed_at_infinity_below_m_s": 2.12982177734375,
+    "open": 3.6365601400881314e-09,
+    "caught_for_a_time": 3.3643858786195704e-11,
+    "came_apart": 4.555555555555555e-06
+   },
+   "rule": "expected number in the whole search of unrelated bodies this slow at infinity, of bodies caught for a time, and of pairs that came apart recently: each below 1 in 10,000 under the stated assumptions"
+  },
+  "most_closed_orbits_last_100000_years": {
+   "claim": 2,
+   "pass": true,
+   "value": {
+    "mass_prior": {
+     "fewest": 181,
+     "most": 182,
+     "states": 200
+    },
+    "flat_log_mass": {
+     "fewest": 195,
+     "most": 196,
+     "states": 200
+    },
+    "largest_energy_change_in_a_step": 1.437882811151553e-13
+   },
+   "rule": "more than half of the chosen closed orbits stay in place for 100,000 years in the tide of the Sun, under both mass priors and with steps of 1, 0.5 and 0.25 years, and every two-body step keeps its energy to 1 part in 10^12"
+  },
+  "open_path_excluded": {
+   "claim": 2,
+   "pass": false,
+   "needed_for": "E2",
+   "value": {
+    "best_open_minus_closed": {
+     "mass_from_brightness": 0.8356282706197085,
+     "mass_free": 0.6369065692230026
+    },
+    "open_paths": [
+     [
+      0.0,
+      1.1837353242746165
+     ],
+     [
+      1.0,
+      2.9184414384503605
+     ],
+     [
+      1.5,
+      5.060627954568074
+     ],
+     [
+      2.0,
+      8.400256500752976
+     ],
+     [
+      2.5,
+      13.664585506660835
+     ],
+     [
+      3.0,
+      21.40909556616524
+     ],
+     [
+      5.0,
+      53.2023367718762
+     ]
+    ]
+   },
+   "rule": "the best open path (any speed at infinity from zero up, both sides in depth) fits worse than the best closed orbit by 9 or more in chi2 with the mass term, under both mass assumptions. This test is not passed today, and this keeps claim 2 at E1"
+  }
+ }
+}

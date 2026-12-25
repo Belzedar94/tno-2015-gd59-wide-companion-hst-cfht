@@ -1,0 +1,24 @@
+{
+ "JPL": {
+  "source": "JPL small-body database, orbit solution 2 of 2021-04-15 13:31:22, 23 observations from 2015-02-20 to 2017-03-30",
+  "epoch_jd_tdb": "2461200.5",
+  "a_au": "44.65434209579529",
+  "e": ".08988820758046161",
+  "i_deg": "3.196847002085719",
+  "H": [
+   "7.3"
+  ],
+  "used_for": "ephemerides and vectors"
+ },
+ "Johnston": {
+  "source": "Johnston's Archive, list of known trans-Neptunian objects, edition of 22 December 2026; no epoch is given there",
+  "a_au": 44.592,
+  "e": 0.091,
+  "i_deg": 3.2,
+  "used_for": "Hill radius at perihelion (44.592 x 0.909 au)"
+ },
+ "MPC": {
+  "H": 7.44
+ },
+ "note": "The elements differ because they belong to different epochs and centres. The osculating a of JPL is 44.654 au at JD 2461200.5 and 44.927 au at JD 2457333.5. The Hill radius changes by less than 1 per cent."
+}

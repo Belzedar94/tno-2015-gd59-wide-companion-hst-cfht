@@ -1,0 +1,70 @@
+{
+ "made_utc": "2026-12-24T19:34:32Z",
+ "what": "One rule for the CFHT 2016 and CFHT 2023 fields. The target, the empty fields and the planted pairs go through exactly the same code and the same numbers.",
+ "known_when_written": "Written after revision 2 and after the referee report ASTRA_R1 had been read, so the target result under similar rules was already known. No planted field of this revision had been made. This is an internal project record (file time and hash), not a registration with a third party.",
+ "origin_of_the_numbers": "0.30, 1.2 to 5 arcsec, 5, 1.5 and 1 per cent come from revision 2. The symmetric clip at 3.5 and the scaling of each map by its own median and scatter between 1.5 and 5.7 arcsec come from the matched test of the referee. Only the two coverage numbers (0.5 and 0.9) are new.",
+ "frame_map": "point-source flux at each offset from the primary, in units of the primary, on a 0.1 arcsec grid, after removal of the primary and of the static sky",
+ "static_mask_ratio": 0.3,
+ "static_mask_text": "in every frame, every map pixel whose static light exceeds this share of the primary is left out before stacking",
+ "clip_sigma": 3.5,
+ "clip_text": "in every map pixel, values further than this many frame errors from the median of the frames are left out, on both sides. This is the only cosmic-ray rule. No frame is removed by hand or by looking at the companion place",
+ "stack": "inverse-variance mean",
+ "standardize_annulus_arcsec": [
+  1.5,
+  5.7
+ ],
+ "standardize_text": "each S/N map is centred and scaled with its own median and 1.4826 times the median absolute deviation in this ring",
+ "search_annulus_arcsec": [
+  1.2,
+  5.0
+ ],
+ "min_weight_fraction": 0.5,
+ "min_weight_text": "a map pixel can be searched if frames worth at least this share of the total weight remain",
+ "min_searchable_area": 0.9,
+ "eligible_text": "a field is eligible if at least this share of its search ring can be searched. All fields are counted twice, over all fields and over eligible fields",
+ "position_and_flux": "parabola through the 3 by 3 pixels at the strongest peak of the standardized map; flux ratio is the stack value there. The search and all control counts use the first stage, positions and fluxes the second (fit_stage)",
+ "promotion": {
+  "min_sn": 5.0,
+  "min_ratio_to_next_peak": 1.5
+ },
+ "fields_per_season": 300,
+ "planted_primary": "a star of the same frame, scaled to the measured flux of the target, with its photon noise, added to the raw cutout before the sky is subtracted. Its place is given to the code with the same pointing error that the target has in that frame",
+ "planted_companion": {
+  "ratio": "flux ratio of the target measured by this rule in the same season",
+  "separation_arcsec": [
+   1.5,
+   4.0
+  ],
+  "position_angle": "any"
+ },
+ "recovered_if_strongest_peak_within_arcsec": 0.35,
+ "control_gate": "at most 1 per cent of all fields, and at most 1 per cent of the eligible fields, are promoted with an S/N as high as the target",
+ "independent_blocks": "fields closer than 10 arcsec share pixels. The count is repeated on a subset with no shared pixels, and upper limits are quoted from that subset",
+ "kept": "every field, with every high empty field, is listed in outputs/controls.csv",
+ "changes_after_this_time": [
+  {
+   "utc": "2026-12-24T19:38:08Z",
+   "sha256_of_the_first_version": "23894a959553da18f3ae36077a93e495fd227227ae8e21ae222855d10fc85817",
+   "change": "fit_stage added",
+   "reason": "The rule was run once on the target. The search result agreed with the referee to all digits, but in 2023 the peak sat 0.19 arcsec from the revision 2 position, because the cosmic ray in frame 2869561p stays below the clip on its flank. The search rule was not changed. No planted field had been made yet."
+  },
+  {
+   "utc": "2026-12-24T19:41:35Z",
+   "sha256_of_the_previous_version": "6f64c95313fcc0175c3b28f091f279659bc91a2e0b867ceb4e24bf0379102983",
+   "change": "no_data_pixels added",
+   "reason": "Frame 1909513p of 11 March 2016 has two dead columns 7 px from the companion place, at value 0 against a sky of 2959. Revision 2 did not mask them, nor the zeros at the chip edges of the 2015 and 2016 cutouts. The 2023 and DECam cutouts have no such pixels. No planted field had been kept yet; two trial passes made to time the code were thrown away."
+  },
+  {
+   "utc": "2026-12-24T19:43:15Z",
+   "sha256_of_the_previous_version": "00529e3e39d92771e7fc3a29514098aa8391fac59114922fc1d065d84f7445b5",
+   "change": "damaged columns added to no_data_pixels",
+   "reason": "Next to the dead column 396 of frame 1909513p, column 397 lies 1515 counts above the sky (32 times the pixel noise) over the full height, 6.4 px from the companion place. In revision 2 the two partly cancelled. No planted field had been kept yet."
+  }
+ ],
+ "fit_stage": {
+  "radius_arcsec": 0.6,
+  "frame_sigma": 4.0,
+  "text": "used only for the position and the flux, never for the search or the promotion. For the strongest peak of every field, a frame is left out if anywhere within this radius it differs by more than this many sigma from the mean of the other frames; the peak is then read again from the remaining frames. Position errors are taken from planted pairs that went through the same two stages"
+ },
+ "no_data_pixels": "pixels that the archive set to 0, or that lie more than 15 sigma below the sky, carry no data; the same holds for a whole detector column whose median differs from the sky by more than 5 times the pixel noise. They are left out of the sky, of the stars, of the PSF, of the primary fit, of the static-sky model and of the point-source flux. A flux needs at least 90 per cent of the PSF weight on good pixels"
+}

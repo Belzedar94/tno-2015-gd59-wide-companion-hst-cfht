@@ -1,0 +1,229 @@
+{
+ "checked_utc": "2026-12-24",
+ "object": "2015 GD59",
+ "queries": [
+  {
+   "tag": "johnston_index",
+   "url": "https://www.johnstonsarchive.net/astro/asteroidmoons.html",
+   "http": 200,
+   "bytes": 111964,
+   "sha256": "bb7dca94ff33acccfe556a02a96a08be7232f38b68f1c9240f6752cb8ab46477",
+   "utc": "2026-12-24T14:30:48",
+   "name_hits": 0
+  },
+  {
+   "tag": "johnston_table",
+   "url": "https://www.johnstonsarchive.net/astro/asteroidmoonsall.html",
+   "http": 200,
+   "bytes": 395788,
+   "sha256": "1227b48ccb2ea00f91cb8a6775c61a974a1625bce3d1e607daf871f55386e9d7",
+   "utc": "2026-12-24T14:30:48",
+   "name_hits": 0
+  },
+  {
+   "tag": "johnston_tno",
+   "url": "https://www.johnstonsarchive.net/astro/tnoslist.html",
+   "http": 200,
+   "bytes": 1318395,
+   "sha256": "a0f1e736e200066e0fbc272b2a800a10db9fa7f8a8797f874f0d8c9d4b1f0a8d",
+   "utc": "2026-12-24T14:30:49",
+   "name_hits": 1
+  },
+  {
+   "tag": "grundy_tnbs",
+   "url": "http://www2.lowell.edu/users/grundy/tnbs/status.html",
+   "http": 404,
+   "bytes": 3212,
+   "sha256": "df08ecea3c17448cf735e62672f7a8dc5e66cc411e620dbd2e609e730d485b48",
+   "utc": "2026-12-24T14:30:49",
+   "name_hits": 0
+  },
+  {
+   "tag": "jpl_sbdb",
+   "url": "https://ssd-api.jpl.nasa.gov/sbdb.api?sstr=2015+GD59&sat=1&phys=1",
+   "http": 400,
+   "bytes": 130,
+   "sha256": "159b8a1295bc76bdf82cac1cb7719625cc220b55b0ecbcb042dd2c1155ad5f41",
+   "utc": "2026-12-24T14:30:50",
+   "name_hits": 0
+  },
+  {
+   "tag": "jpl_sb_sat",
+   "url": "https://ssd-api.jpl.nasa.gov/sb_sat.api",
+   "http": 200,
+   "bytes": 119163,
+   "sha256": "fd0afe6a2df68284742dae793af53ca3dddcdab4e3ca2c72da73b08255d12ef5",
+   "utc": "2026-12-24T14:30:51",
+   "name_hits": 0
+  },
+  {
+   "tag": "cbet_index",
+   "url": "https://www.cbat.eps.harvard.edu/cbet/RecentCBETs.html",
+   "http": 200,
+   "bytes": 81496,
+   "sha256": "0a1d82c3553fc5ca765dc2181bb31b0813ef02983e70c353b3847d55d6bc9a21",
+   "utc": "2026-12-24T14:30:52",
+   "name_hits": 0
+  },
+  {
+   "tag": "arxiv_name",
+   "url": "https://export.arxiv.org/api/query?search_query=all%3A%222015+GD59%22&max_results=20",
+   "http": 200,
+   "bytes": 708,
+   "sha256": "4cbb8acf01e40fc5f0e885c6ae9ca969827f01ac726eedf9d4c9c9492c70e9de",
+   "utc": "2026-12-24T14:30:57",
+   "name_hits": 1
+  },
+  {
+   "tag": "arxiv_wide",
+   "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22binary%22+AND+%28abs%3A%22trans-Neptunian%22+OR+abs%3A%22Kuiper+belt%22+OR+abs%3A%22transneptunian%22%29+AND+%28abs%3A%22wide%22+OR+abs%3A%22ultra-wide%22%29&max_results=60&sortBy=submittedDate&sortOrder=descending",
+   "http": 200,
+   "bytes": 116164,
+   "sha256": "64eb010d52e2b237f8c29d96990e107670cf09650c85f6b131b358648228457c",
+   "utc": "2026-12-24T14:31:02",
+   "name_hits": 0
+  },
+  {
+   "tag": "zenodo_name",
+   "url": "https://zenodo.org/api/records?q=%222015+GD59%22&size=25&sort=bestmatch",
+   "http": 200,
+   "bytes": 441,
+   "sha256": "42fe74c630dde00a13e920c8544e84f112375d8b05f125c8e547a71a8b74cbfb",
+   "utc": "2026-12-24T14:31:03",
+   "name_hits": 0
+  },
+  {
+   "tag": "zenodo_wide",
+   "url": "https://zenodo.org/api/records?q=wide+binary+trans-Neptunian+object&size=25&sort=bestmatch",
+   "http": 200,
+   "bytes": 180578,
+   "sha256": "ac4016513e95f0688f9a019504917dbe609f1411ba5a8cf53f0ad608fe341b03",
+   "utc": "2026-12-24T14:31:03",
+   "name_hits": 0
+  },
+  {
+   "tag": "zenodo_ssols",
+   "url": "https://zenodo.org/api/records?q=%22Kuiper+belt%22+binary+Hubble+companion&size=25&sort=bestmatch",
+   "http": 200,
+   "bytes": 185651,
+   "sha256": "718682f4dbbd4da8cc77ae64681cbef7291e84dde01e1d20fe994cbdbc1470bc",
+   "utc": "2026-12-24T14:31:05",
+   "name_hits": 0
+  },
+  {
+   "tag": "openalex_name",
+   "url": "https://api.openalex.org/works?search=%222015+GD59%22&per-page=25",
+   "http": 200,
+   "bytes": 1068,
+   "sha256": "8309edd0123b7710e3afd96d86da080a05ed864110395c7c560ae748d31e3819",
+   "utc": "2026-12-24T14:31:05",
+   "name_hits": 4
+  },
+  {
+   "tag": "openalex_wide",
+   "url": "https://api.openalex.org/works?search=ultra-wide+trans-Neptunian+binary&filter=from_publication_date%3A2025-01-01&per-page=40",
+   "http": 200,
+   "bytes": 1513221,
+   "sha256": "c4654927dae05e57d435126c4d5c282a9b5d3f149c3dc07c905f8913ebd5b53f",
+   "utc": "2026-12-24T14:31:07",
+   "name_hits": 0
+  },
+  {
+   "tag": "crossref_name",
+   "url": "https://api.crossref.org/works?query.bibliographic=%222015+GD59%22+trans-Neptunian+binary&rows=20",
+   "http": 200,
+   "bytes": 527557,
+   "sha256": "ba160dd3b193aa0f4ad10b2c258abaf280f7ac3748f5ee7b9a3394ccb251c2cb",
+   "utc": "2026-12-24T14:31:11",
+   "name_hits": 0
+  },
+  {
+   "tag": "crossref_benecchi",
+   "url": "https://api.crossref.org/works/10.1016/j.icarus.2026.117165",
+   "http": 200,
+   "bytes": 27674,
+   "sha256": "62d818cdc671e5bfcb7ac9592d57f1dbe2811856656e67b3a854b638e24e2fcc",
+   "utc": "2026-12-24T14:31:11",
+   "name_hits": 0
+  },
+  {
+   "tag": "datacite",
+   "url": "https://api.datacite.org/dois?query=%222015+GD59%22&page%5Bsize%5D=25",
+   "http": 200,
+   "bytes": 148,
+   "sha256": "cab403924c5100e8a44c07e5a785ef64b7dca0d1c5dee268746b7a06bbe5e19d",
+   "utc": "2026-12-24T14:31:28",
+   "name_hits": 0
+  }
+ ],
+ "johnston": {
+  "tno_list_line": [
+   "2015 GD59 cubewano-cold 44.592 0.091 40.519 48.664 3.20 118? ? (0.152) 2015 4"
+  ],
+  "note": "BIN: marks known binaries in that list; none for 2015 GD59",
+  "widest_tno_pairs": [
+   "2001 QW322 TNO 43.846 0.026 128 103,500 126 AOT 2001 Nov 09 J. J. Kavelaars, J.-M. Petit, B. Gladman, and M. Holman",
+   "(612687) 2003 UN284 TNO 42.793 0.007 124 54,000 83 IMG 2003 Dec 05 R. L. Millis, K. B. Clancy, and the Deep Ecliptic Survey team",
+   "(525462) 2005 EO304 TNO 45.900 0.074 152.4 69,700 78 AOT 2005 May 10 S. D. Kern and J. L. Elliot"
+  ],
+  "sha256": {
+   "johnston_table.txt": "20bdd825243855efec71e1182d1eab5a41aecea463246ff8ff34d2f9d2d5d8e8",
+   "johnston_tno.txt": "0a008b54535d3f3ec8551fd00d208b5b9e79ce608ee359bfe3ccd1baded571b0",
+   "johnston_index.txt": "e8c123e4b0e9ab91f646c5ee3283921d4c214d5b30b13043e79d88374034c55c"
+  }
+ },
+ "jpl_satellite_list": {
+  "mentions": 0,
+  "sha256": "3d2e93056a54256b3e6d2a721a51b7064e9c1d7e0437bbbd23be498212972a87"
+ },
+ "cbet_index": {
+  "mentions": 0,
+  "sha256": "9891df6e5064d7518a1452cf398d582cc877ce3100b619c0364004cd476f7b84"
+ },
+ "grundy": {
+  "url": "http://web.archive.org/web/20251121062947/http://www2.lowell.edu/users/grundy/tnbs/status.html",
+  "note": "live page 404 on 24 Dec 2026, archived copy of 21 Nov 2025 read",
+  "mentions": 0,
+  "sha256": "261235e155c9ea1853f6c541c7974b07dfd3649f5426544ed545c6f0f324124a"
+ },
+ "mpc": {
+  "url": "https://minorplanetcenter.net/db_search/show_object?object_id=2015+GD59",
+  "page_mentions_of_binary_or_companion": 0,
+  "observations": 23,
+  "first": "2015 02 20.63493 ",
+  "last": "2017 03 30.49709 ",
+  "sha256": "8a4363e2a88a922f01a6ebeb783f80b2c62dbc0aacb3d8bfd25a6941e03c461a"
+ },
+ "porter_2024": {
+  "source": "arXiv 2406.02808, table 1 (Hubble programme 15648 team)",
+  "row": [
+   [
+    "",
+    "2015 GD 59",
+    "24.2",
+    "0.048",
+    "0.6",
+    "19.4:1",
+    ""
+   ]
+  ],
+  "note": "magnitude, then no remark: neither Blended nor Separated",
+  "pairs": {
+   "Blended": 19,
+   "Separated": 23
+  }
+ },
+ "skydex": {
+  "tree": {
+   "sha": "05688f6724eec54489fe005cfb372236081f0c21",
+   "files": 31082
+  },
+  "open_pull_requests": 9,
+  "hits": []
+ },
+ "zenodo_exact_name": 0,
+ "not_checked": [
+  "full table of Benecchi, Grundy and Parker 2026 (Icarus 457, 117165) is behind a paywall; its abstract uses the same 23 resolved and 19 blended pairs",
+  "unpublished knowledge of the teams of HST 15648 and CFHT 23AP34"
+ ]
+}

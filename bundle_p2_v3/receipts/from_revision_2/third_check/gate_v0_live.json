@@ -1,0 +1,162 @@
+[
+ {
+  "tag": "johnston_all",
+  "url": "https://www.johnstonsarchive.net/astro/asteroidmoonsall.html",
+  "http": 200,
+  "bytes": 395788,
+  "sha256": "1227b48ccb2ea00f91cb8a6775c61a974a1625bce3d1e607daf871f55386e9d7",
+  "utc": "2026-12-24T17:01:34Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "johnston_index",
+  "url": "https://www.johnstonsarchive.net/astro/asteroidmoons.html",
+  "http": 200,
+  "bytes": 111964,
+  "sha256": "bb7dca94ff33acccfe556a02a96a08be7232f38b68f1c9240f6752cb8ab46477",
+  "utc": "2026-12-24T17:01:37Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "jpl_sat",
+  "url": "https://ssd-api.jpl.nasa.gov/sb_sat.api",
+  "http": 200,
+  "bytes": 119163,
+  "sha256": "602054755325b27d4e62915e24e541f221213906df9b8fd6c3f8d250f0cc857d",
+  "utc": "2026-12-24T17:01:40Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "cbet",
+  "url": "https://www.cbat.eps.harvard.edu/cbet/RecentCBETs.html",
+  "http": 200,
+  "bytes": 81496,
+  "sha256": "0a1d82c3553fc5ca765dc2181bb31b0813ef02983e70c353b3847d55d6bc9a21",
+  "utc": "2026-12-24T17:01:42Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "arxiv_name",
+  "url": "https://export.arxiv.org/api/query?search_query=all%3A%222015%20GD59%22&max_results=20",
+  "http": 200,
+  "bytes": 708,
+  "sha256": "6e9ed5c7cbbb7864eb5e517d2b943ad8e149c59d5b0ca74de32bbb65b512a934",
+  "utc": "2026-12-24T17:01:50Z",
+  "name_hits": 1,
+  "error": null
+ },
+ {
+  "tag": "arxiv_new_tnb",
+  "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22trans-Neptunian%22%20OR%20abs%3A%22transneptunian%22%20OR%20abs%3A%22Kuiper%20belt%22%20OR%20abs%3A%22TNO%22%20OR%20abs%3A%22KBO%22%29%20AND%20%28abs%3Abinary%20OR%20abs%3Abinaries%20OR%20abs%3Acompanion%20OR%20abs%3Asatellite%29&max_results=80&sortBy=submittedDate&sortOrder=descending",
+  "http": 200,
+  "bytes": 263857,
+  "sha256": "49523fec49b666fc796b66a8fd84620ed9ed2e38b67b14a543cc3478e842ee1e",
+  "utc": "2026-12-24T17:01:56Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "arxiv_fraser",
+  "url": "https://export.arxiv.org/api/query?search_query=au%3AFraser_W%20AND%20cat%3Aastro-ph.EP&max_results=60&sortBy=submittedDate&sortOrder=descending",
+  "http": 200,
+  "bytes": 42148,
+  "sha256": "5ccc8e73728c3fe413cbdc4a0d72a3f7be98824a0ed9e78a983fab0761d3fb07",
+  "utc": "2026-12-24T17:02:01Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "zenodo_name",
+  "url": "https://zenodo.org/api/records?q=%222015%20GD59%22&size=25&sort=bestmatch",
+  "http": 200,
+  "bytes": 441,
+  "sha256": "42fe74c630dde00a13e920c8544e84f112375d8b05f125c8e547a71a8b74cbfb",
+  "utc": "2026-12-24T17:02:13Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "zenodo_tnb",
+  "url": "https://zenodo.org/api/records?q=trans-Neptunian%20binary%20wide%20companion%20CFHT%20Hubble&size=25&sort=bestmatch",
+  "http": 200,
+  "bytes": 163681,
+  "sha256": "dfa4153ce8773a63b7d7144b8732f605bb056d23a19fd93ab1ed053add57d41f",
+  "utc": "2026-12-24T17:02:18Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "openalex_name",
+  "url": "https://api.openalex.org/works?search=%222015%20GD59%22&per-page=25",
+  "http": 200,
+  "bytes": 1068,
+  "sha256": "fbaa0c20bc5ba9a3bd64d16fd0401b4ff90aa4c824d2547390791b2514f0aebe",
+  "utc": "2026-12-24T17:02:20Z",
+  "name_hits": 4,
+  "error": null
+ },
+ {
+  "tag": "openalex_benecchi",
+  "url": "https://api.openalex.org/works/doi:10.1016/j.icarus.2026.117165",
+  "http": 200,
+  "bytes": 21370,
+  "sha256": "69a6d712114b2e8fa757c74aba7e4bafb9330d750748eac0cedb850a3ce8e6f7",
+  "utc": "2026-12-24T17:02:22Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "crossref_benecchi",
+  "url": "https://api.crossref.org/works/10.1016/j.icarus.2026.117165",
+  "http": 200,
+  "bytes": 27674,
+  "sha256": "62d818cdc671e5bfcb7ac9592d57f1dbe2811856656e67b3a854b638e24e2fcc",
+  "utc": "2026-12-24T17:02:25Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "s2_benecchi",
+  "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.icarus.2026.117165?fields=title,abstract,openAccessPdf,externalIds",
+  "http": 200,
+  "bytes": 1083,
+  "sha256": "5c9408169a1d2ab2166006f0156b583edbeeaae3ac4b4cfca12faf102b1a03f6",
+  "utc": "2026-12-24T17:02:27Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "unpaywall_like_core",
+  "url": "https://api.crossref.org/works?query.bibliographic=Benecchi%20Grundy%20Parker%20transneptunian%20binaries%202026&rows=10&filter=from-pub-date:2026-01-01",
+  "http": 200,
+  "bytes": 132070,
+  "sha256": "d18a4f204f5006e12b19e0d6b09a0bd7beb2ab40e5c416e2cc9b833ace21d5e8",
+  "utc": "2026-12-24T17:02:37Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "datacite",
+  "url": "https://api.datacite.org/dois?query=%222015%20GD59%22&page%5Bsize%5D=25",
+  "http": 200,
+  "bytes": 150,
+  "sha256": "0d758c337115455914dce774325fb259fef1446d5a1ceba2ae10934e0070feb4",
+  "utc": "2026-12-24T17:03:26Z",
+  "name_hits": 0,
+  "error": null
+ },
+ {
+  "tag": "buie",
+  "url": "https://www.boulder.swri.edu/~buie/kbo/astrom/15GD59.html",
+  "http": 200,
+  "bytes": 8447,
+  "sha256": "ec758c564d76ca92735eb3ee03e12b8646aba0b6deafc040c5a3b44664de776a",
+  "utc": "2026-12-24T17:03:30Z",
+  "name_hits": 29,
+  "error": null
+ }
+]

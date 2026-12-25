@@ -1,0 +1,30 @@
+{
+ "what": "Table entry of the one CFHT frame of 2017 that revision 2 carried without using it. The image (cfht2017.npz) stays in bundle_p2/data. The scripts cfht_times.py and horizons_places.py read this entry when the image file is absent",
+ "meta": [
+  {
+   "img": "2089312p",
+   "mjd": 57842.4970949074,
+   "t": 360.0,
+   "filt": "GRI.MP9605",
+   "ra": 207.210150042921,
+   "dec": -9.38398965277783,
+   "xy": [
+    420.4000000000001,
+    420.4000000000001
+   ],
+   "J": [
+    [
+     5.420326951434532,
+     0.012122672696176567
+    ],
+    [
+     0.038141752219945764,
+     -5.374004559674557
+    ]
+   ],
+   "zp": null,
+   "gain": 1.5811,
+   "scale": 0.187
+  }
+ ]
+}

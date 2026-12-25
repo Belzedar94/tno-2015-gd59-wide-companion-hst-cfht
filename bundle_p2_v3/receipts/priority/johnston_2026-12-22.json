@@ -1,0 +1,2288 @@
+{
+ "source": "https://www.johnstonsarchive.net/astro/asteroidmoonsall.html",
+ "edition": "22 December 2026",
+ "sha256": "1227b48ccb2ea00f91cb8a6775c61a974a1625bce3d1e607daf871f55386e9d7",
+ "column": "sep. (km). The page does not define it. For pairs with a solved orbit it is the semimajor axis, for the others an estimate, so it cannot be compared one to one with a distance on the sky at one date",
+ "scope": "rows of type TNO. The five moons of Pluto are listed apart and left out of the comparison of pairs",
+ "rows": 223,
+ "pluto_rows": 5,
+ "pair_rows": 218,
+ "pair_rows_with_a_number": 189,
+ "names_2015_GD59": 0,
+ "above_50000_km": [
+  {
+   "name": "2001 QW322",
+   "a_au": "43.846",
+   "e": "0.026",
+   "separation_km": 103500.0,
+   "separation_text": "103,500",
+   "method": "AOT",
+   "reported": "2001 Nov 09",
+   "notes": ""
+  },
+  {
+   "name": "(525462) 2005 EO304",
+   "a_au": "45.900",
+   "e": "0.074",
+   "separation_km": 69700.0,
+   "separation_text": "69,700",
+   "method": "AOT",
+   "reported": "2005 May 10",
+   "notes": ""
+  },
+  {
+   "name": "(612687) 2003 UN284",
+   "a_au": "42.793",
+   "e": "0.007",
+   "separation_km": 54000.0,
+   "separation_text": "54,000",
+   "method": "IMG",
+   "reported": "2003 Dec 05",
+   "notes": ""
+  },
+  {
+   "name": "2015 QL14",
+   "a_au": "43.698",
+   "e": "0.115",
+   "separation_km": 52000.0,
+   "separation_text": "52,000",
+   "method": "AOT",
+   "reported": "2018 Mar 07",
+   "notes": ""
+  }
+ ],
+ "pluto": [
+  {
+   "name": "(134340) Pluto",
+   "a_au": "39.445",
+   "e": "0.250",
+   "separation_km": 19573.0,
+   "separation_text": "19,573",
+   "method": "IMG",
+   "reported": "1978 Jul 07",
+   "notes": "named Charon"
+  },
+  {
+   "name": "(134340) Pluto",
+   "a_au": "39.445",
+   "e": "0.250",
+   "separation_km": 48694.0,
+   "separation_text": "48,694",
+   "method": "HST",
+   "reported": "2005 Oct 31",
+   "notes": "named Nix"
+  },
+  {
+   "name": "(134340) Pluto",
+   "a_au": "39.445",
+   "e": "0.250",
+   "separation_km": 64738.0,
+   "separation_text": "64,738",
+   "method": "HST",
+   "reported": "2005 Oct 31",
+   "notes": "named Hydra"
+  },
+  {
+   "name": "(134340) Pluto",
+   "a_au": "39.445",
+   "e": "0.250",
+   "separation_km": 57783.0,
+   "separation_text": "57,783",
+   "method": "HST",
+   "reported": "2011 Jul 20",
+   "notes": "named Kerberos"
+  },
+  {
+   "name": "(134340) Pluto",
+   "a_au": "39.445",
+   "e": "0.250",
+   "separation_km": 42656.0,
+   "separation_text": "42,656",
+   "method": "HST",
+   "reported": "2012 Jul 11",
+   "notes": "named Styx"
+  }
+ ],
+ "all_pairs": [
+  {
+   "name": "2001 QW322",
+   "a_au": "43.846",
+   "e": "0.026",
+   "separation_km": 103500.0,
+   "separation_text": "103,500",
+   "method": "AOT",
+   "reported": "2001 Nov 09",
+   "notes": ""
+  },
+  {
+   "name": "(525462) 2005 EO304",
+   "a_au": "45.900",
+   "e": "0.074",
+   "separation_km": 69700.0,
+   "separation_text": "69,700",
+   "method": "AOT",
+   "reported": "2005 May 10",
+   "notes": ""
+  },
+  {
+   "name": "(612687) 2003 UN284",
+   "a_au": "42.793",
+   "e": "0.007",
+   "separation_km": 54000.0,
+   "separation_text": "54,000",
+   "method": "IMG",
+   "reported": "2003 Dec 05",
+   "notes": ""
+  },
+  {
+   "name": "2015 QL14",
+   "a_au": "43.698",
+   "e": "0.115",
+   "separation_km": 52000.0,
+   "separation_text": "52,000",
+   "method": "AOT",
+   "reported": "2018 Mar 07",
+   "notes": ""
+  },
+  {
+   "name": "(136108) Haumea",
+   "a_au": "42.892",
+   "e": "0.200",
+   "separation_km": 49880.0,
+   "separation_text": "49,880",
+   "method": "AOT",
+   "reported": "2005 Jul 29",
+   "notes": "named Hi'iaka"
+  },
+  {
+   "name": "(136199) Eris",
+   "a_au": "68.153",
+   "e": "0.432",
+   "separation_km": 37270.0,
+   "separation_text": "37,270",
+   "method": "AOT",
+   "reported": "2005 Oct 02",
+   "notes": "named Dysnomia"
+  },
+  {
+   "name": "2013 RJ124",
+   "a_au": "44.227",
+   "e": "0.057",
+   "separation_km": 34900.0,
+   "separation_text": "34,900",
+   "method": "IMG",
+   "reported": "2023 Apr 06",
+   "notes": ""
+  },
+  {
+   "name": "(364171) 2006 JZ81",
+   "a_au": "44.723",
+   "e": "0.081",
+   "separation_km": 34000.0,
+   "separation_text": "34,000",
+   "method": "AOT",
+   "reported": "2011 Aug 11",
+   "notes": ""
+  },
+  {
+   "name": "(612147) 2000 CF105",
+   "a_au": "44.129",
+   "e": "0.042",
+   "separation_km": 33500.0,
+   "separation_text": "33,500",
+   "method": "HST",
+   "reported": "2002 Mar 22",
+   "notes": ""
+  },
+  {
+   "name": "(671468) 2014 LQ28",
+   "a_au": "44.046",
+   "e": "0.104",
+   "separation_km": 32900.0,
+   "separation_text": "32,900",
+   "method": "AOT",
+   "reported": "2018 Feb 04",
+   "notes": ""
+  },
+  {
+   "name": "2021 DN15",
+   "a_au": "43.740",
+   "e": "0.040",
+   "separation_km": 31900.0,
+   "separation_text": "31,900",
+   "method": "AOT",
+   "reported": "2021 Dec 19",
+   "notes": ""
+  },
+  {
+   "name": "2006 CH69",
+   "a_au": "46.045",
+   "e": "0.042",
+   "separation_km": 31600.0,
+   "separation_text": "31,600",
+   "method": "AOT",
+   "reported": "2010 Aug 05",
+   "notes": ""
+  },
+  {
+   "name": "(554099) 2012 KU50",
+   "a_au": "40.946",
+   "e": "0.245",
+   "separation_km": 30000.0,
+   "separation_text": "30,000",
+   "method": "IMG",
+   "reported": "2021 Nov 27",
+   "notes": ""
+  },
+  {
+   "name": "(88611) Teharonhiawako",
+   "a_au": "43.894",
+   "e": "0.030",
+   "separation_km": 27670.0,
+   "separation_text": "27,670",
+   "method": "AOT",
+   "reported": "2001 Oct 15",
+   "notes": "named Sawiskera"
+  },
+  {
+   "name": "(160256) 2002 PD149",
+   "a_au": "42.903",
+   "e": "0.064",
+   "separation_km": 26780.0,
+   "separation_text": "26,780",
+   "method": "HST",
+   "reported": "2007 Aug 31",
+   "notes": ""
+  },
+  {
+   "name": "(136108) Haumea",
+   "a_au": "42.892",
+   "e": "0.200",
+   "separation_km": 25657.0,
+   "separation_text": "25,657",
+   "method": "AOT",
+   "reported": "2005 Dec 01",
+   "notes": "named Namaka"
+  },
+  {
+   "name": "2006 BR284",
+   "a_au": "44.098",
+   "e": "0.046",
+   "separation_km": 25500.0,
+   "separation_text": "25,500",
+   "method": "AOT",
+   "reported": "2011 Aug 11",
+   "notes": ""
+  },
+  {
+   "name": "(225088) Gonggong",
+   "a_au": "66.990",
+   "e": "0.507",
+   "separation_km": 24100.0,
+   "separation_text": "24,100",
+   "method": "HST",
+   "reported": "2016 Oct 17",
+   "notes": "named Xiangliu"
+  },
+  {
+   "name": "2004 PW117",
+   "a_au": "43.812",
+   "e": "0.057",
+   "separation_km": 23190.0,
+   "separation_text": "23,190",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "1998 WW31",
+   "a_au": "44.432",
+   "e": "0.091",
+   "separation_km": 22617.0,
+   "separation_text": "22,617",
+   "method": "AOT",
+   "reported": "2001 Apr 16",
+   "notes": "designated S/2000 (1998 WW31) 1"
+  },
+  {
+   "name": "(524531) 2002 XH91",
+   "a_au": "43.752",
+   "e": "0.094",
+   "separation_km": 22430.0,
+   "separation_text": "22,430",
+   "method": "HST",
+   "reported": "2009 May 27",
+   "notes": ""
+  },
+  {
+   "name": "2002 VF130",
+   "a_au": "45.572",
+   "e": "0.116",
+   "separation_km": 22400.0,
+   "separation_text": "22,400",
+   "method": "HST",
+   "reported": "2009 May 03",
+   "notes": ""
+  },
+  {
+   "name": "(511551) 2014 UD225",
+   "a_au": "43.281",
+   "e": "0.133",
+   "separation_km": 21400.0,
+   "separation_text": "21,400",
+   "method": "AOT",
+   "reported": "2017 Apr 04",
+   "notes": ""
+  },
+  {
+   "name": "(136472) Makemake",
+   "a_au": "45.286",
+   "e": "0.166",
+   "separation_km": 21100.0,
+   "separation_text": "21,100",
+   "method": "HST",
+   "reported": "2016 Apr 26",
+   "notes": "designated S/2015 (136472) 1"
+  },
+  {
+   "name": "(341520) Mors-Somnus",
+   "a_au": "39.323",
+   "e": "0.267",
+   "separation_km": 21040.0,
+   "separation_text": "21,040",
+   "method": "AOT",
+   "reported": "2008 Aug 01",
+   "notes": "named Somnus"
+  },
+  {
+   "name": "(666201) 2009 YK32",
+   "a_au": "44.098",
+   "e": "0.030",
+   "separation_km": 20000.0,
+   "separation_text": "20,000",
+   "method": "AOT",
+   "reported": "2024 Feb 20",
+   "notes": ""
+  },
+  {
+   "name": "2021 DS15",
+   "a_au": "43.479",
+   "e": "0.051",
+   "separation_km": 19800.0,
+   "separation_text": "19,800",
+   "method": "AOT",
+   "reported": "2021 Dec 21",
+   "notes": ""
+  },
+  {
+   "name": "2016 PO296",
+   "a_au": "58.275",
+   "e": "0.301",
+   "separation_km": 19000.0,
+   "separation_text": "19000",
+   "method": "AOT",
+   "reported": "2024 Nov 18",
+   "notes": ""
+  },
+  {
+   "name": "[hst5]",
+   "a_au": "42.900",
+   "e": "?",
+   "separation_km": 16400.0,
+   "separation_text": "16,400",
+   "method": "HST",
+   "reported": "2010 Oct 01",
+   "notes": "no designation for primary"
+  },
+  {
+   "name": "2002 VD131",
+   "a_au": "44.950",
+   "e": "0.066",
+   "separation_km": 14900.0,
+   "separation_text": "14,900",
+   "method": "AOT",
+   "reported": "2017 Apr 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 RT245",
+   "a_au": "44.790",
+   "e": "0.090",
+   "separation_km": 14680.0,
+   "separation_text": "14,680",
+   "method": "HST",
+   "reported": "2019 Nov 05",
+   "notes": ""
+  },
+  {
+   "name": "(50000) Quaoar",
+   "a_au": "43.148",
+   "e": "0.036",
+   "separation_km": 13330.0,
+   "separation_text": "13,330",
+   "method": "HST",
+   "reported": "2007 Feb 22",
+   "notes": "named Weywot"
+  },
+  {
+   "name": "(505447) 2013 SQ99",
+   "a_au": "44.115",
+   "e": "0.095",
+   "separation_km": 13300.0,
+   "separation_text": "13,300",
+   "method": "AOT",
+   "reported": "2017 Apr 04",
+   "notes": ""
+  },
+  {
+   "name": "(612549) 2003 HG57",
+   "a_au": "43.677",
+   "e": "0.032",
+   "separation_km": 13200.0,
+   "separation_text": "13,200",
+   "method": "HST",
+   "reported": "2012 May",
+   "notes": ""
+  },
+  {
+   "name": "2004 KH19",
+   "a_au": "40.761",
+   "e": "0.119",
+   "separation_km": 13000.0,
+   "separation_text": "13,000",
+   "method": "AOT",
+   "reported": "2010 Aug 05",
+   "notes": ""
+  },
+  {
+   "name": "2021 DM15",
+   "a_au": "45.360",
+   "e": "0.033",
+   "separation_km": 13000.0,
+   "separation_text": "13,000",
+   "method": "AOT",
+   "reported": "2021 Dec 21",
+   "notes": ""
+  },
+  {
+   "name": "(534625) 2014 UQ224",
+   "a_au": "44.683",
+   "e": "0.044",
+   "separation_km": 13000.0,
+   "separation_text": "13,000",
+   "method": "AOT",
+   "reported": "2024 Feb 20",
+   "notes": ""
+  },
+  {
+   "name": "(26308) 1998 SM165",
+   "a_au": "48.065",
+   "e": "0.374",
+   "separation_km": 11377.0,
+   "separation_text": "11,377",
+   "method": "HST",
+   "reported": "2002 Jan 24",
+   "notes": "designated S/2001 (26308) 1"
+  },
+  {
+   "name": "(506121) 2016 BP81",
+   "a_au": "43.623",
+   "e": "0.078",
+   "separation_km": 11300.0,
+   "separation_text": "11,300",
+   "method": "AOT",
+   "reported": "2017 Apr 04",
+   "notes": ""
+  },
+  {
+   "name": "2004 PB108",
+   "a_au": "45.025",
+   "e": "0.110",
+   "separation_km": 10400.0,
+   "separation_text": "10,400",
+   "method": "HST",
+   "reported": "2007 Mar 03",
+   "notes": ""
+  },
+  {
+   "name": "(525816) 2005 SF278",
+   "a_au": "43.500",
+   "e": "0.183",
+   "separation_km": 10275.0,
+   "separation_text": "10,275",
+   "method": "HST",
+   "reported": "2018 Feb 07",
+   "notes": ""
+  },
+  {
+   "name": "(275809) 2001 QY297",
+   "a_au": "43.682",
+   "e": "0.082",
+   "separation_km": 9960.0,
+   "separation_text": "9,960",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(148780) Altjira",
+   "a_au": "44.401",
+   "e": "0.058",
+   "separation_km": 9904.0,
+   "separation_text": "9,904",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(532037) Chiminigagua",
+   "a_au": "58.789",
+   "e": "0.397",
+   "separation_km": 9800.0,
+   "separation_text": "9,800",
+   "method": "HST",
+   "reported": "2018 Aug 10",
+   "notes": ""
+  },
+  {
+   "name": "(524366) 2001 XR254",
+   "a_au": "42.787",
+   "e": "0.037",
+   "separation_km": 9311.0,
+   "separation_text": "9,311",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(471165) 2010 HE79",
+   "a_au": "38.800",
+   "e": "0.178",
+   "separation_km": 9300.0,
+   "separation_text": "9,300",
+   "method": "AOT",
+   "reported": "2020 Jan 28",
+   "notes": ""
+  },
+  {
+   "name": "(90482) Orcus",
+   "a_au": "39.146",
+   "e": "0.228",
+   "separation_km": 9000.0,
+   "separation_text": "9,000",
+   "method": "HST",
+   "reported": "2007 Feb 22",
+   "notes": "named Vanth"
+  },
+  {
+   "name": "(119067) 2001 KP76",
+   "a_au": "43.422",
+   "e": "0.187",
+   "separation_km": 8900.0,
+   "separation_text": "8,900",
+   "method": "HST",
+   "reported": "2008 Feb 19",
+   "notes": ""
+  },
+  {
+   "name": "2003 QY90",
+   "a_au": "42.626",
+   "e": "0.055",
+   "separation_km": 8549.0,
+   "separation_text": "8,549",
+   "method": "AOT",
+   "reported": "2003 Oct 29",
+   "notes": ""
+  },
+  {
+   "name": "(58534) Logos",
+   "a_au": "45.443",
+   "e": "0.124",
+   "separation_km": 8217.0,
+   "separation_text": "8,217",
+   "method": "HST",
+   "reported": "2002 Feb 11",
+   "notes": "named Zoe"
+  },
+  {
+   "name": "(523756) 2014 WD509",
+   "a_au": "43.799",
+   "e": "0.048",
+   "separation_km": 7910.0,
+   "separation_text": "7,910",
+   "method": "HST",
+   "reported": "2020 Jul",
+   "notes": ""
+  },
+  {
+   "name": "2003 YS179",
+   "a_au": "43.863",
+   "e": "0.025",
+   "separation_km": 7830.0,
+   "separation_text": "7,830",
+   "method": "HST",
+   "reported": "2011",
+   "notes": ""
+  },
+  {
+   "name": "(469705) |=Kagara",
+   "a_au": "43.829",
+   "e": "0.087",
+   "separation_km": 7670.0,
+   "separation_text": "7,670",
+   "method": "HST",
+   "reported": "2011",
+   "notes": "named !Haunu"
+  },
+  {
+   "name": "2005 GD187",
+   "a_au": "43.253",
+   "e": "0.015",
+   "separation_km": 7600.0,
+   "separation_text": "7,600",
+   "method": "HST",
+   "reported": "2011",
+   "notes": ""
+  },
+  {
+   "name": "(47171) Lempo",
+   "a_au": "39.472",
+   "e": "0.226",
+   "separation_km": 7411.0,
+   "separation_text": "7,411",
+   "method": "HST",
+   "reported": "2002 Jan 10",
+   "notes": "named Paha"
+  },
+  {
+   "name": "(160091) 2000 OL67",
+   "a_au": "44.992",
+   "e": "0.107",
+   "separation_km": 7400.0,
+   "separation_text": "7,400",
+   "method": "HST",
+   "reported": "2008 Feb 19",
+   "notes": ""
+  },
+  {
+   "name": "(208996) Achlys",
+   "a_au": "39.680",
+   "e": "0.174",
+   "separation_km": 7200.0,
+   "separation_text": "7,200",
+   "method": "HST",
+   "reported": "2007 Feb 22",
+   "notes": ""
+  },
+  {
+   "name": "2005 CE81",
+   "a_au": "42.534",
+   "e": "0.043",
+   "separation_km": 6960.0,
+   "separation_text": "6,960",
+   "method": "HST",
+   "reported": "2020 May",
+   "notes": ""
+  },
+  {
+   "name": "(508788) 2000 CQ114",
+   "a_au": "46.114",
+   "e": "0.110",
+   "separation_km": 6940.0,
+   "separation_text": "6,940",
+   "method": "HST",
+   "reported": "2004 Feb 16",
+   "notes": ""
+  },
+  {
+   "name": "2004 PV117",
+   "a_au": "46.350",
+   "e": "0.159",
+   "separation_km": 6800.0,
+   "separation_text": "6,800",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "2015 RB280",
+   "a_au": "44.173",
+   "e": "0.078",
+   "separation_km": 6700.0,
+   "separation_text": "6,700",
+   "method": "HST",
+   "reported": "2019 Nov 05",
+   "notes": ""
+  },
+  {
+   "name": "(385446) Manwe",
+   "a_au": "43.635",
+   "e": "0.115",
+   "separation_km": 6674.0,
+   "separation_text": "6,674",
+   "method": "HST",
+   "reported": "2006 Sep 07",
+   "notes": "named Thorondor"
+  },
+  {
+   "name": "(229762) G!kun||'homdima",
+   "a_au": "72.723",
+   "e": "0.484",
+   "separation_km": 6035.0,
+   "separation_text": "6,035",
+   "method": "HST",
+   "reported": "2011 Sep",
+   "notes": "named G!o'e!Hu"
+  },
+  {
+   "name": "2015 VW168",
+   "a_au": "42.498",
+   "e": "0.045",
+   "separation_km": 5960.0,
+   "separation_text": "5,960",
+   "method": "HST",
+   "reported": "2019 Nov 05",
+   "notes": ""
+  },
+  {
+   "name": "2004 PX117",
+   "a_au": "44.464",
+   "e": "0.099",
+   "separation_km": 5940.0,
+   "separation_text": "5,940",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "2004 MU8",
+   "a_au": "45.127",
+   "e": "0.075",
+   "separation_km": 5840.0,
+   "separation_text": "5,840",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "(50000) Quaoar",
+   "a_au": "43.148",
+   "e": "0.036",
+   "separation_km": 5800.0,
+   "separation_text": "5,800",
+   "method": "OCC",
+   "reported": "2025 Aug",
+   "notes": ""
+  },
+  {
+   "name": "(120347) Salacia",
+   "a_au": "41.962",
+   "e": "0.106",
+   "separation_km": 5724.0,
+   "separation_text": "5,724",
+   "method": "HST",
+   "reported": "2006 Sep 19",
+   "notes": "named Actaea"
+  },
+  {
+   "name": "(505476) 2013 UL15",
+   "a_au": "45.736",
+   "e": "0.099",
+   "separation_km": 5370.0,
+   "separation_text": "5,370",
+   "method": "HST",
+   "reported": "2019 Nov 05",
+   "notes": ""
+  },
+  {
+   "name": "2015 VM173",
+   "a_au": "43.741",
+   "e": "0.058",
+   "separation_km": 5290.0,
+   "separation_text": "5,290",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "2015 RP280",
+   "a_au": "45.808",
+   "e": "0.094",
+   "separation_km": 5080.0,
+   "separation_text": "5,080",
+   "method": "HST",
+   "reported": "2019 Nov 05",
+   "notes": ""
+  },
+  {
+   "name": "(612176) 2000 QL251",
+   "a_au": "47.738",
+   "e": "0.218",
+   "separation_km": 4992.0,
+   "separation_text": "4,992",
+   "method": "HST",
+   "reported": "2006 Sep 12",
+   "notes": ""
+  },
+  {
+   "name": "(174567) Varda",
+   "a_au": "45.634",
+   "e": "0.142",
+   "separation_km": 4800.0,
+   "separation_text": "4,800",
+   "method": "HST",
+   "reported": "2011 Sep",
+   "notes": "named Ilmare"
+  },
+  {
+   "name": "(55637) Uni",
+   "a_au": "42.785",
+   "e": "0.145",
+   "separation_km": 4770.0,
+   "separation_text": "4,770",
+   "method": "HST",
+   "reported": "2007 Feb 22",
+   "notes": "named Tinia"
+  },
+  {
+   "name": "(66652) Borasisi",
+   "a_au": "43.616",
+   "e": "0.085",
+   "separation_km": 4528.0,
+   "separation_text": "4,528",
+   "method": "HST",
+   "reported": "2003 Jun 06",
+   "notes": "named Pabu"
+  },
+  {
+   "name": "2006 JV58",
+   "a_au": "44.971",
+   "e": "0.060",
+   "separation_km": 4340.0,
+   "separation_text": "4,340",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "2004 KE19",
+   "a_au": "44.720",
+   "e": "0.054",
+   "separation_km": 4110.0,
+   "separation_text": "4,110",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "(50000) Quaoar",
+   "a_au": "43.148",
+   "e": "0.036",
+   "separation_km": 4100.0,
+   "separation_text": "4,100",
+   "method": "OCC",
+   "reported": "2023 Feb 08",
+   "notes": "rings"
+  },
+  {
+   "name": "(119979) 2002 WC19",
+   "a_au": "48.182",
+   "e": "0.265",
+   "separation_km": 4092.0,
+   "separation_text": "4,092",
+   "method": "HST",
+   "reported": "2007 Feb 27",
+   "notes": ""
+  },
+  {
+   "name": "(612242) 2001 QQ322",
+   "a_au": "43.930",
+   "e": "0.054",
+   "separation_km": 3890.0,
+   "separation_text": "3,890",
+   "method": "HST",
+   "reported": "2008 Mar 04",
+   "notes": ""
+  },
+  {
+   "name": "2003 TJ58",
+   "a_au": "44.152",
+   "e": "0.083",
+   "separation_km": 3834.0,
+   "separation_text": "3,834",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(469610) 2004 HF79",
+   "a_au": "43.623",
+   "e": "0.035",
+   "separation_km": 3820.0,
+   "separation_text": "3,820",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "(612239) 2001 QC298",
+   "a_au": "46.191",
+   "e": "0.122",
+   "separation_km": 3810.0,
+   "separation_text": "3,810",
+   "method": "HST",
+   "reported": "2002 Dec 17",
+   "notes": ""
+  },
+  {
+   "name": "2004 SC60",
+   "a_au": "44.157",
+   "e": "0.272",
+   "separation_km": 3700.0,
+   "separation_text": "3700",
+   "method": "HST",
+   "reported": "2024 Jul 15",
+   "notes": ""
+  },
+  {
+   "name": "2004 HK79",
+   "a_au": "44.231",
+   "e": "0.086",
+   "separation_km": 3600.0,
+   "separation_text": "3,600",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "2004 KB19",
+   "a_au": "39.782",
+   "e": "0.220",
+   "separation_km": 3400.0,
+   "separation_text": "3,400",
+   "method": "HST",
+   "reported": "2015 Aug",
+   "notes": ""
+  },
+  {
+   "name": "1999 RT214",
+   "a_au": "42.647",
+   "e": "0.049",
+   "separation_km": 3396.0,
+   "separation_text": "3,396",
+   "method": "HST",
+   "reported": "2006 Sep 29",
+   "notes": ""
+  },
+  {
+   "name": "(303712) 2005 PR21",
+   "a_au": "44.045",
+   "e": "0.101",
+   "separation_km": 3390.0,
+   "separation_text": "3,390",
+   "method": "HST",
+   "reported": "2008 Mar 04",
+   "notes": ""
+  },
+  {
+   "name": "(612095) 1999 OJ4",
+   "a_au": "38.107",
+   "e": "0.024",
+   "separation_km": 3306.0,
+   "separation_text": "3,306",
+   "method": "HST",
+   "reported": "2005 Oct 06",
+   "notes": ""
+  },
+  {
+   "name": "(82157) 2001 FM185",
+   "a_au": "38.718",
+   "e": "0.058",
+   "separation_km": 3130.0,
+   "separation_text": "3,130",
+   "method": "HST",
+   "reported": "2011",
+   "notes": ""
+  },
+  {
+   "name": "2006 SF369",
+   "a_au": "63.318",
+   "e": "0.383",
+   "separation_km": 3120.0,
+   "separation_text": "3,120",
+   "method": "HST",
+   "reported": "2008 Feb 19",
+   "notes": ""
+  },
+  {
+   "name": "(508869) 2002 VT130",
+   "a_au": "42.213",
+   "e": "0.036",
+   "separation_km": 3110.0,
+   "separation_text": "3,110",
+   "method": "HST",
+   "reported": "2009 Sep 24",
+   "notes": ""
+  },
+  {
+   "name": "2005 BW49",
+   "a_au": "43.864",
+   "e": "0.076",
+   "separation_km": 2956.0,
+   "separation_text": "2,956",
+   "method": "HST",
+   "reported": "2020 Feb 23",
+   "notes": ""
+  },
+  {
+   "name": "2004 HD79",
+   "a_au": "46.293",
+   "e": "0.027",
+   "separation_km": 2780.0,
+   "separation_text": "2,780",
+   "method": "HST",
+   "reported": "2019 Aug",
+   "notes": ""
+  },
+  {
+   "name": "(79360) Sila-Nunam",
+   "a_au": "44.133",
+   "e": "0.016",
+   "separation_km": 2777.0,
+   "separation_text": "2,777",
+   "method": "HST",
+   "reported": "2005 Oct 06",
+   "notes": "named Nunam"
+  },
+  {
+   "name": "(80806) 2000 CM105",
+   "a_au": "42.403",
+   "e": "0.067",
+   "separation_km": 2700.0,
+   "separation_text": "2,700",
+   "method": "HST",
+   "reported": "2005 Oct 06",
+   "notes": ""
+  },
+  {
+   "name": "(612141) 1999 XY143",
+   "a_au": "43.224",
+   "e": "0.078",
+   "separation_km": 2670.0,
+   "separation_text": "2,670",
+   "method": "HST",
+   "reported": "2009 Sep 24",
+   "notes": ""
+  },
+  {
+   "name": "2007 DS101",
+   "a_au": "43.813",
+   "e": "0.083",
+   "separation_km": 2617.0,
+   "separation_text": "2,617",
+   "method": "HST",
+   "reported": "2020 Feb 23",
+   "notes": ""
+  },
+  {
+   "name": "(612203) 2000 WT169",
+   "a_au": "45.121",
+   "e": "0.009",
+   "separation_km": 2600.0,
+   "separation_text": "2,600",
+   "method": "HST",
+   "reported": "2009 Sep 27",
+   "notes": ""
+  },
+  {
+   "name": "(50000) Quaoar",
+   "a_au": "43.148",
+   "e": "0.036",
+   "separation_km": 2520.0,
+   "separation_text": "2,520",
+   "method": "OCC",
+   "reported": "2023 May 05",
+   "notes": "rings"
+  },
+  {
+   "name": "(60458) 2000 CM114",
+   "a_au": "59.923",
+   "e": "0.407",
+   "separation_km": 2497.0,
+   "separation_text": "2,497",
+   "method": "HST",
+   "reported": "2006 Mar 18",
+   "notes": ""
+  },
+  {
+   "name": "(123509) 2000 WK183",
+   "a_au": "44.619",
+   "e": "0.050",
+   "separation_km": 2366.0,
+   "separation_text": "2,366",
+   "method": "HST",
+   "reported": "2007 Feb 21",
+   "notes": ""
+  },
+  {
+   "name": "2005 VZ122",
+   "a_au": "41.497",
+   "e": "0.182",
+   "separation_km": 2300.0,
+   "separation_text": "2,300",
+   "method": "HST",
+   "reported": "2011",
+   "notes": ""
+  },
+  {
+   "name": "(134860) 2000 OJ67",
+   "a_au": "42.713",
+   "e": "0.020",
+   "separation_km": 2270.0,
+   "separation_text": "2,270",
+   "method": "HST",
+   "reported": "2005 Oct 06",
+   "notes": ""
+  },
+  {
+   "name": "(469505) 2003 FE128",
+   "a_au": "47.949",
+   "e": "0.253",
+   "separation_km": 2140.0,
+   "separation_text": "2,140",
+   "method": "HST",
+   "reported": "2012 May",
+   "notes": ""
+  },
+  {
+   "name": "2006 WF206",
+   "a_au": "43.245",
+   "e": "0.051",
+   "separation_km": 2100.0,
+   "separation_text": "2,100",
+   "method": "HST",
+   "reported": "2020",
+   "notes": ""
+  },
+  {
+   "name": "(182933) 2002 GZ31",
+   "a_au": "50.378",
+   "e": "0.239",
+   "separation_km": 2060.0,
+   "separation_text": "2,060",
+   "method": "HST",
+   "reported": "2007 Feb 28",
+   "notes": ""
+  },
+  {
+   "name": "(612733) 2003 YU179",
+   "a_au": "46.541",
+   "e": "0.155",
+   "separation_km": 2000.0,
+   "separation_text": "2,000",
+   "method": "HST",
+   "reported": "2009 Sep 27",
+   "notes": ""
+  },
+  {
+   "name": "(469509) 2003 HC57",
+   "a_au": "44.034",
+   "e": "0.070",
+   "separation_km": 1960.0,
+   "separation_text": "1,960",
+   "method": "HST",
+   "reported": "2020 Jul",
+   "notes": ""
+  },
+  {
+   "name": "(82075) 2000 YW134",
+   "a_au": "58.340",
+   "e": "0.294",
+   "separation_km": 1900.0,
+   "separation_text": "1,900",
+   "method": "HST",
+   "reported": "2005 Oct 06",
+   "notes": ""
+  },
+  {
+   "name": "2001 FL185",
+   "a_au": "44.326",
+   "e": "0.080",
+   "separation_km": 1900.0,
+   "separation_text": "1,900",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(38628) Huya",
+   "a_au": "39.413",
+   "e": "0.276",
+   "separation_km": 1900.0,
+   "separation_text": "1,900",
+   "method": "HST",
+   "reported": "2012 Jul 12",
+   "notes": ""
+  },
+  {
+   "name": "(65489) Ceto",
+   "a_au": "101.903",
+   "e": "0.825",
+   "separation_km": 1840.0,
+   "separation_text": "1,840",
+   "method": "HST",
+   "reported": "2006 Aug",
+   "notes": "named Phorcys"
+  },
+  {
+   "name": "2015 GH58",
+   "a_au": "43.257",
+   "e": "0.024",
+   "separation_km": 1800.0,
+   "separation_text": "1800",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(84522) 2002 TC302",
+   "a_au": "55.837",
+   "e": "0.300",
+   "separation_km": 1800.0,
+   "separation_text": "1,800",
+   "method": "T/OCC",
+   "reported": "2026 May 22",
+   "notes": ""
+  },
+  {
+   "name": "(612578) 2003 QR91",
+   "a_au": "47.034",
+   "e": "0.188",
+   "separation_km": 1790.0,
+   "separation_text": "1,790",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(444025) 2004 HJ79",
+   "a_au": "43.731",
+   "e": "0.048",
+   "separation_km": 1600.0,
+   "separation_text": "1600",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 EM149",
+   "a_au": "45.002",
+   "e": "0.053",
+   "separation_km": 1600.0,
+   "separation_text": "1600",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(469514) 2003 QA91",
+   "a_au": "44.485",
+   "e": "0.066",
+   "separation_km": 1594.0,
+   "separation_text": "1,594",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(42355) Typhon",
+   "a_au": "38.108",
+   "e": "0.540",
+   "separation_km": 1580.0,
+   "separation_text": "1,580",
+   "method": "HST",
+   "reported": "2006 Feb 15",
+   "notes": "named Echidna"
+  },
+  {
+   "name": "(524217) 2001 RZ143",
+   "a_au": "43.888",
+   "e": "0.060",
+   "separation_km": 1560.0,
+   "separation_text": "1,560",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(523983) 1999 RY214",
+   "a_au": "44.938",
+   "e": "0.175",
+   "separation_km": 1500.0,
+   "separation_text": "1,500",
+   "method": "HST",
+   "reported": "2009 Sep 24",
+   "notes": ""
+  },
+  {
+   "name": "2015 GP58",
+   "a_au": "43.809",
+   "e": "0.078",
+   "separation_km": 1500.0,
+   "separation_text": "1500",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "1998 WV24",
+   "a_au": "39.053",
+   "e": "0.041",
+   "separation_km": 1420.0,
+   "separation_text": "1,420",
+   "method": "HST",
+   "reported": "2008 Oct 29",
+   "notes": ""
+  },
+  {
+   "name": "(500835) 2013 GN137",
+   "a_au": "43.844",
+   "e": "0.062",
+   "separation_km": 1400.0,
+   "separation_text": "1400",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 UW16",
+   "a_au": "44.715",
+   "e": "0.074",
+   "separation_km": 1400.0,
+   "separation_text": "1400",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2007 CQ79",
+   "a_au": "45.341",
+   "e": "0.074",
+   "separation_km": 1400.0,
+   "separation_text": "1400",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 GF138",
+   "a_au": "43.810",
+   "e": "0.021",
+   "separation_km": 1400.0,
+   "separation_text": "1400",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 VA169",
+   "a_au": "44.231",
+   "e": "0.047",
+   "separation_km": 1400.0,
+   "separation_text": "1400",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(20000) Varuna",
+   "a_au": "43.207",
+   "e": "0.052",
+   "separation_km": 1300.0,
+   "separation_text": "1,300",
+   "method": "LC",
+   "reported": "2019 Sep 10",
+   "notes": ""
+  },
+  {
+   "name": "(612719) 2003 WU188",
+   "a_au": "44.410",
+   "e": "0.042",
+   "separation_km": 1300.0,
+   "separation_text": "1,300",
+   "method": "HST",
+   "reported": "2007 Mar 14",
+   "notes": ""
+  },
+  {
+   "name": "(523624) 2008 CT190",
+   "a_au": "53.042",
+   "e": "0.346",
+   "separation_km": 1300.0,
+   "separation_text": "1,300",
+   "method": "HST",
+   "reported": "2018 Apr 29",
+   "notes": ""
+  },
+  {
+   "name": "2004 PT117",
+   "a_au": "43.139",
+   "e": "0.037",
+   "separation_km": 1300.0,
+   "separation_text": "1300",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 RO281",
+   "a_au": "44.290",
+   "e": "0.178",
+   "separation_km": 1300.0,
+   "separation_text": "1300",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(612087) 1999 CU153",
+   "a_au": "44.102",
+   "e": "0.068",
+   "separation_km": 1300.0,
+   "separation_text": "1300",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2004 HG79",
+   "a_au": "44.002",
+   "e": "0.019",
+   "separation_km": 1300.0,
+   "separation_text": "1300",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 GS56",
+   "a_au": "43.001",
+   "e": "0.022",
+   "separation_km": 1300.0,
+   "separation_text": "1300",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 VB170",
+   "a_au": "44.130",
+   "e": "0.016",
+   "separation_km": 1300.0,
+   "separation_text": "1300",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 VQ173",
+   "a_au": "45.113",
+   "e": "0.110",
+   "separation_km": 1300.0,
+   "separation_text": "1300",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(469420) 2001 XP254",
+   "a_au": "42.564",
+   "e": "0.224",
+   "separation_km": 1200.0,
+   "separation_text": "1,200",
+   "method": "HST",
+   "reported": "2011",
+   "notes": ""
+  },
+  {
+   "name": "(609222) 2004 VB131",
+   "a_au": "44.519",
+   "e": "0.065",
+   "separation_km": 1200.0,
+   "separation_text": "1200",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(612157) 2000 FG8",
+   "a_au": "43.659",
+   "e": "0.066",
+   "separation_km": 1200.0,
+   "separation_text": "1200",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2004 HE79",
+   "a_au": "44.098",
+   "e": "0.094",
+   "separation_km": 1200.0,
+   "separation_text": "1200",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 GX137",
+   "a_au": "43.054",
+   "e": "0.056",
+   "separation_km": 1200.0,
+   "separation_text": "1200",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 SJ100",
+   "a_au": "43.900",
+   "e": "0.038",
+   "separation_km": 1200.0,
+   "separation_text": "1200",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 SL100",
+   "a_au": "44.170",
+   "e": "0.067",
+   "separation_km": 1200.0,
+   "separation_text": "1200",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 VY170",
+   "a_au": "43.510",
+   "e": "0.030",
+   "separation_km": 1200.0,
+   "separation_text": "1200",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(60621) 2000 FE8",
+   "a_au": "55.580",
+   "e": "0.406",
+   "separation_km": 1180.0,
+   "separation_text": "1,180",
+   "method": "HST",
+   "reported": "2007 Mar 03",
+   "notes": ""
+  },
+  {
+   "name": "2015 RJ277",
+   "a_au": "46.992",
+   "e": "0.206",
+   "separation_km": 1100.0,
+   "separation_text": "1,100",
+   "method": "HST",
+   "reported": "2021 Mar 31",
+   "notes": ""
+  },
+  {
+   "name": "2015 VT168",
+   "a_au": "45.668",
+   "e": "0.043",
+   "separation_km": 1100.0,
+   "separation_text": "1100",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(612619) 2003 SN317",
+   "a_au": "42.826",
+   "e": "0.043",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2004 VD131",
+   "a_au": "46.758",
+   "e": "0.133",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2006 QF181",
+   "a_au": "45.189",
+   "e": "0.078",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 GC58",
+   "a_au": "43.878",
+   "e": "0.029",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 GU56",
+   "a_au": "43.193",
+   "e": "0.041",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(505446) 2013 SP99",
+   "a_au": "44.143",
+   "e": "0.063",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2004 KG19",
+   "a_au": "43.093",
+   "e": "0.018",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 SV100",
+   "a_au": "43.402",
+   "e": "0.030",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 UP15",
+   "a_au": "47.040",
+   "e": "0.087",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 UY16",
+   "a_au": "44.339",
+   "e": "0.093",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 GO57",
+   "a_au": "42.958",
+   "e": "0.042",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 GR56",
+   "a_au": "43.907",
+   "e": "0.038",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 RA280",
+   "a_au": "45.163",
+   "e": "0.089",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 VP168",
+   "a_au": "45.858",
+   "e": "0.006",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2015 VQ169",
+   "a_au": "44.186",
+   "e": "0.029",
+   "separation_km": 1000.0,
+   "separation_text": "1000",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(500838) 2013 GV137",
+   "a_au": "43.569",
+   "e": "0.087",
+   "separation_km": 900.0,
+   "separation_text": "900",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 GU137",
+   "a_au": "44.586",
+   "e": "0.070",
+   "separation_km": 900.0,
+   "separation_text": "900",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 UO15",
+   "a_au": "43.662",
+   "e": "0.045",
+   "separation_km": 900.0,
+   "separation_text": "900",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(47171) Lempo",
+   "a_au": "39.472",
+   "e": "0.226",
+   "separation_km": 867.0,
+   "separation_text": "867",
+   "method": "HST",
+   "reported": "2007 Oct",
+   "notes": "named Hiisi"
+  },
+  {
+   "name": "(587670) 2006 QE181",
+   "a_au": "42.867",
+   "e": "0.032",
+   "separation_km": 800.0,
+   "separation_text": "800",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 UN15",
+   "a_au": "45.494",
+   "e": "0.052",
+   "separation_km": 800.0,
+   "separation_text": "800",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "2013 UR17",
+   "a_au": "44.672",
+   "e": "0.071",
+   "separation_km": 800.0,
+   "separation_text": "800",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(511552) 2014 UE225",
+   "a_au": "44.043",
+   "e": "0.058",
+   "separation_km": 700.0,
+   "separation_text": "700",
+   "method": "HST",
+   "reported": "2024 Jun 04",
+   "notes": ""
+  },
+  {
+   "name": "(20000) Varuna",
+   "a_au": "43.207",
+   "e": "0.052",
+   "separation_km": 600.0,
+   "separation_text": "600",
+   "method": "LC",
+   "reported": "2002 Apr",
+   "notes": ""
+  },
+  {
+   "name": "(612088) 1999 CM158",
+   "a_au": "39.470",
+   "e": "0.277",
+   "separation_km": 450.0,
+   "separation_text": "450",
+   "method": "HST",
+   "reported": "2020 Feb 23",
+   "notes": ""
+  },
+  {
+   "name": "(48639) 1995 TL8",
+   "a_au": "52.560",
+   "e": "0.236",
+   "separation_km": 420.0,
+   "separation_text": "420",
+   "method": "HST",
+   "reported": "2005 Oct 06",
+   "notes": ""
+  },
+  {
+   "name": "(10199) Chariklo",
+   "a_au": "15.754",
+   "e": "0.172",
+   "separation_km": 404.8,
+   "separation_text": "404.8",
+   "method": "OCC",
+   "reported": "2014 Mar 26",
+   "notes": "rings"
+  },
+  {
+   "name": "2005 TV189",
+   "a_au": "39.629",
+   "e": "0.193",
+   "separation_km": 400.0,
+   "separation_text": "400",
+   "method": "OCC",
+   "reported": "2020 Oct 23",
+   "notes": ""
+  },
+  {
+   "name": "(10199) Chariklo",
+   "a_au": "15.754",
+   "e": "0.172",
+   "separation_km": 390.6,
+   "separation_text": "390.6",
+   "method": "OCC",
+   "reported": "2014 Mar 26",
+   "notes": "rings"
+  },
+  {
+   "name": "(148780) Altjira",
+   "a_au": "44.401",
+   "e": "0.058",
+   "separation_km": 375.0,
+   "separation_text": "375",
+   "method": "DYN",
+   "reported": "2022 Dec",
+   "notes": ""
+  },
+  {
+   "name": "(523764) 2014 WC510",
+   "a_au": "39.236",
+   "e": "0.247",
+   "separation_km": 349.0,
+   "separation_text": "349",
+   "method": "OCC",
+   "reported": "2020 Sep 28",
+   "notes": ""
+  },
+  {
+   "name": "(10199) Chariklo",
+   "a_au": "15.754",
+   "e": "0.172",
+   "separation_km": 335.0,
+   "separation_text": "335",
+   "method": "DYN",
+   "reported": "2024 Feb 06",
+   "notes": ""
+  },
+  {
+   "name": "1999 RT214",
+   "a_au": "42.647",
+   "e": "0.049",
+   "separation_km": 300.0,
+   "separation_text": "300",
+   "method": "DYN",
+   "reported": "2022 Dec",
+   "notes": ""
+  },
+  {
+   "name": "2011 JY31",
+   "a_au": "44.293",
+   "e": "0.064",
+   "separation_km": 198.6,
+   "separation_text": "198.6",
+   "method": "SC",
+   "reported": "2022 Jan 16",
+   "notes": "based on New Horizons spacecraft observations"
+  },
+  {
+   "name": "(139775) 2001 QG298",
+   "a_au": "39.752",
+   "e": "0.201",
+   "separation_km": 172.0,
+   "separation_text": "172",
+   "method": "LC",
+   "reported": "2004 Feb 12",
+   "notes": ""
+  },
+  {
+   "name": "2014 OS393",
+   "a_au": "43.940",
+   "e": "0.030",
+   "separation_km": 150.0,
+   "separation_text": "150",
+   "method": "SC",
+   "reported": "2022 Jan 16",
+   "notes": "based on New Horizons spacecraft observations"
+  },
+  {
+   "name": "(58534) Logos",
+   "a_au": "45.082",
+   "e": "0.122",
+   "separation_km": 80.0,
+   "separation_text": "80",
+   "method": "LC",
+   "reported": "2025 Apr 21",
+   "notes": ""
+  },
+  {
+   "name": "(523798) 2017 CX33",
+   "a_au": "72.875",
+   "e": "0.857",
+   "separation_km": 35.0,
+   "separation_text": "35",
+   "method": "LC",
+   "reported": "2020 Feb 26",
+   "notes": ""
+  },
+  {
+   "name": "(353222) 2009 YD7",
+   "a_au": "123.315",
+   "e": "0.892",
+   "separation_km": 34.0,
+   "separation_text": "34",
+   "method": "LC",
+   "reported": "2020 Feb 26",
+   "notes": ""
+  },
+  {
+   "name": "(90377) Sedna",
+   "a_au": "532.266",
+   "e": "0.857",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2004 Mar 15",
+   "notes": "refuted, long period rejected"
+  },
+  {
+   "name": "(32929) 1995 QY9",
+   "a_au": "39.702",
+   "e": "0.264",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2004 May",
+   "notes": ""
+  },
+  {
+   "name": "(33128) 1998 BU48",
+   "a_au": "33.433",
+   "e": "0.384",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2004 May",
+   "notes": ""
+  },
+  {
+   "name": "(47932) 2000 GN171",
+   "a_au": "39.375",
+   "e": "0.282",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2004 May",
+   "notes": ""
+  },
+  {
+   "name": "(26308) 1998 SM165",
+   "a_au": "48.065",
+   "e": "0.374",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2004 May",
+   "notes": ""
+  },
+  {
+   "name": "(136108) Haumea",
+   "a_au": "43.166",
+   "e": "0.192",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "OCC",
+   "reported": "2017 Oct 12",
+   "notes": "rings"
+  },
+  {
+   "name": "(136199) Eris",
+   "a_au": "68.153",
+   "e": "0.432",
+   "separation_km": null,
+   "separation_text": "~23,000",
+   "method": "DYN",
+   "reported": "2020 Sep 29",
+   "notes": ""
+  },
+  {
+   "name": "(55637) Uni",
+   "a_au": "42.785",
+   "e": "0.145",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "DYN",
+   "reported": "2026 May 22",
+   "notes": ""
+  },
+  {
+   "name": "(524366) 2001 XR254",
+   "a_au": "42.787",
+   "e": "0.037",
+   "separation_km": null,
+   "separation_text": "~280",
+   "method": "AOT",
+   "reported": "2026 Jul 30",
+   "notes": ""
+  },
+  {
+   "name": "(612620) 2003 SQ317",
+   "a_au": "42.629",
+   "e": "0.080",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2013 Sep 06",
+   "notes": ""
+  },
+  {
+   "name": "(2060) Chiron",
+   "a_au": "13.638",
+   "e": "0.382",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "OCC",
+   "reported": "2015 Jan 26",
+   "notes": "rings"
+  },
+  {
+   "name": "(2060) Chiron",
+   "a_au": "13.638",
+   "e": "0.382",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "OCC",
+   "reported": "2019",
+   "notes": ""
+  },
+  {
+   "name": "(612891) 2004 TT357",
+   "a_au": "54.901",
+   "e": "0.427",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2017 Jul 31",
+   "notes": ""
+  },
+  {
+   "name": "(486958) Arrokoth",
+   "a_au": "44.236",
+   "e": "0.038",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "OCC",
+   "reported": "2017 Aug 03",
+   "notes": "refuted--contact binary"
+  },
+  {
+   "name": "(523794) 2015 RR245",
+   "a_au": "82.924",
+   "e": "0.587",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "AOT",
+   "reported": "2019 Sep",
+   "notes": ""
+  },
+  {
+   "name": "(534073) 2014 QL441",
+   "a_au": "49.260",
+   "e": "0.268",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "IMG",
+   "reported": "2023 Apr 06",
+   "notes": ""
+  },
+  {
+   "name": "2016 TT94",
+   "a_au": "42.311",
+   "e": "0.170",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "IMG",
+   "reported": "2023 Apr 06",
+   "notes": ""
+  },
+  {
+   "name": "(19521) Chaos",
+   "a_au": "46.016",
+   "e": "0.108",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "OCC",
+   "reported": "2023 Jul 11",
+   "notes": "rings"
+  },
+  {
+   "name": "(612793) 2004 PW107",
+   "a_au": "44.133",
+   "e": "0.140",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "LC",
+   "reported": "2023 Aug",
+   "notes": ""
+  },
+  {
+   "name": "2004 VU75",
+   "a_au": "43.946",
+   "e": "0.131",
+   "separation_km": null,
+   "separation_text": "~1500",
+   "method": "HST",
+   "reported": "2025 Sep 03",
+   "notes": ""
+  },
+  {
+   "name": "2024 XW49",
+   "a_au": "45.98",
+   "e": "0.185",
+   "separation_km": null,
+   "separation_text": "~38,000",
+   "method": "AOT",
+   "reported": "2026 Jan 07",
+   "notes": ""
+  },
+  {
+   "name": "(555678) 2014 CO23",
+   "a_au": "43.911",
+   "e": "0.178",
+   "separation_km": null,
+   "separation_text": "~4,450",
+   "method": "HST",
+   "reported": "2026 Mar 17",
+   "notes": ""
+  },
+  {
+   "name": "(119951) 2002 KX14",
+   "a_au": "38.622",
+   "e": "0.045",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "T/OCC",
+   "reported": "2026 May 22",
+   "notes": ""
+  },
+  {
+   "name": "(307261) Mani",
+   "a_au": "41.595",
+   "e": "0.149",
+   "separation_km": null,
+   "separation_text": "?",
+   "method": "T/OCC",
+   "reported": "2026 May 22",
+   "notes": ""
+  },
+  {
+   "name": "(555915) 2014 GX53",
+   "a_au": "40.535",
+   "e": "0.136",
+   "separation_km": null,
+   "separation_text": "~7200",
+   "method": "HST",
+   "reported": "2026 May 27",
+   "notes": ""
+  },
+  {
+   "name": "(532092) 2013 HU156",
+   "a_au": "39.399",
+   "e": "0.123",
+   "separation_km": null,
+   "separation_text": "~3000",
+   "method": "HST",
+   "reported": "2026 Jun 11",
+   "notes": ""
+  },
+  {
+   "name": "(307616) 2003 QW90",
+   "a_au": "43.903",
+   "e": "0.079",
+   "separation_km": null,
+   "separation_text": "~1800",
+   "method": "HST",
+   "reported": "2026 Sep 12",
+   "notes": ""
+  },
+  {
+   "name": "(175113) 2004 PF115",
+   "a_au": "38.930",
+   "e": "0.068",
+   "separation_km": null,
+   "separation_text": "~2300",
+   "method": "HST",
+   "reported": "2026 Sep 14",
+   "notes": ""
+  },
+  {
+   "name": "(556068) 2014 JR80",
+   "a_au": "39.229",
+   "e": "0.094",
+   "separation_km": null,
+   "separation_text": "~24000",
+   "method": "HST",
+   "reported": "2026 Sep 14",
+   "notes": ""
+  }
+ ]
+}

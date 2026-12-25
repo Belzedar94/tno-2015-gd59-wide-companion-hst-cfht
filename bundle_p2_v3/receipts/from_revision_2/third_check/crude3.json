@@ -1,0 +1,17 @@
+{
+ "companion": {
+  "place": [
+   -0.44999999999999996,
+   -1.95
+  ],
+  "height": 0.0028887609241642024,
+  "light_max": 0.14809550539513805,
+  "light_mean": -0.028382392493853412
+ },
+ "n": 400,
+ "as_strong": 0,
+ "star_light_under_strong": [],
+ "clean": 274,
+ "clean_as_strong": 0,
+ "clean_highest": 0.6033841619214189
+}

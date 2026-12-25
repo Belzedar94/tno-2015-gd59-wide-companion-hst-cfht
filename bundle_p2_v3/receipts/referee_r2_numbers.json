@@ -1,0 +1,36 @@
+{
+ "what": "Numbers measured by the referee and quoted in the texts of this folder. They are not measurements of this project",
+ "source": "ASTRA_R2_2015GD59_AUDIT.md, 24 December 2026",
+ "frame_1909513p": {
+  "shift_between_revisions_2_and_3_arcsec": 0.3777,
+  "columns_masked_in_the_code_of_revision_2_arcsec": 0.35308,
+  "columns_restored_in_the_code_of_revision_3_arcsec": 0.01567
+ },
+ "survival": {
+  "own_solver": "C++, universal variable",
+  "survivors_mass_prior": {
+   "1": 182,
+   "0.5": 182,
+   "0.25": 182
+  },
+  "survivors_flat_log_mass": {
+   "1": 196,
+   "0.5": 196,
+   "0.25": 196
+  },
+  "failing_steps_of_revision_3": [
+   16,
+   806
+  ],
+  "largest_place_error_km": [
+   1047.43,
+   7923.82
+  ]
+ },
+ "johnston_later": {
+  "edition": "24 December 2026",
+  "tno_rows": 223,
+  "same_as_frozen": true,
+  "sha256": "8e6be44093fc4a213e6fe1dd7db0f64723b174e6095e2e1ee9d03c603f01f03d"
+ }
+}

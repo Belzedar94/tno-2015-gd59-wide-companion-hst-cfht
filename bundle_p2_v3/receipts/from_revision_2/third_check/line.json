@@ -1,0 +1,42 @@
+{
+ "sealed positions": {
+  "straight_chi2": 59.5,
+  "orbit_chi2": 5.7,
+  "orbit_a_km": -24220,
+  "bound": false,
+  "mass_1e18kg": 0.57,
+  "rel_speed_m_s": 1.52
+ },
+ "2023 place from the crude stack": {
+  "straight_chi2": 53.1,
+  "orbit_chi2": 5.7,
+  "orbit_a_km": -17110,
+  "bound": false,
+  "mass_1e18kg": 0.51,
+  "rel_speed_m_s": 1.65
+ },
+ "2023 error doubled": {
+  "straight_chi2": 23.1,
+  "orbit_chi2": 5.7,
+  "orbit_a_km": -28410,
+  "bound": false,
+  "mass_1e18kg": 0.6,
+  "rel_speed_m_s": 1.47
+ },
+ "all errors 1.5 times larger": {
+  "straight_chi2": 26.4,
+  "orbit_chi2": 2.6,
+  "orbit_a_km": -24171,
+  "bound": false,
+  "mass_1e18kg": 0.64,
+  "rel_speed_m_s": 1.59
+ },
+ "2023 place from the blind check": {
+  "straight_chi2": 60.6,
+  "orbit_chi2": 5.7,
+  "orbit_a_km": -31335,
+  "bound": false,
+  "mass_1e18kg": 0.61,
+  "rel_speed_m_s": 1.43
+ }
+}

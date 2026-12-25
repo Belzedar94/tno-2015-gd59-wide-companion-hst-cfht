@@ -1,0 +1,47 @@
+{
+ "what": "Every step at which a source could have been picked, in order. The control fields of this bundle measure only the last steps, inside the CFHT images",
+ "steps": [
+  {
+   "step": "angles tried by the search for wide pairs, runs 01 to 04",
+   "number": 10,
+   "names": "W1a, W1b, W1c Euclid, W2b Rubin, W3a, W3b Minor Planet Center lists, W5 Roman, W6 Hubble 18010, W7 CFHT shapes (169 of 1,417 objects, 111 measured), W8 Euclid catalogue (a test only), W9 Hubble 15648",
+   "found": "no new wide pair before W9"
+  },
+  {
+   "step": "W9: names of programme 15648 searched",
+   "number": "202 in run 03, 205 now",
+   "found": "target found in 192, rule can apply to 172"
+  },
+  {
+   "step": "rule for false friends added while the search ran",
+   "number": 1,
+   "found": "hot pixels that follow the dither (2007 CS79, 2007 DS101, 2015 GT58) led to the test against the detector"
+  },
+  {
+   "step": "W9: sources sent to the second stage",
+   "number": 9,
+   "found": "4 passed: 2006 CH69, 2004 PW117 and 2005 EO304 are known pairs, 2015 GD59 is new"
+  },
+  {
+   "step": "false tracks through the same Hubble rule",
+   "number": 804,
+   "found": "11 passed (1.4 per cent). Hubble alone is not proof"
+  },
+  {
+   "step": "objects followed in other archives",
+   "number": 1,
+   "found": "2015 GD59 only"
+  },
+  {
+   "step": "other data sets opened for it, in this order",
+   "number": 4,
+   "found": "CFHT 2023 (source found), DECam 2018 (too shallow), then the 2015 and 2016 search areas were fixed, then CFHT 2015 (too shallow) and CFHT 2016 (source found inside the area). One CFHT frame of 2017 was packaged in revision 2 and never used"
+  },
+  {
+   "step": "reductions of the CFHT data",
+   "number": 5,
+   "found": "run 03, run 04 (revisions 1 and 2), blind check, third check, revision 3 (revision 4 uses the same reduction). All find the source; positions agree within their errors, except the first group of 2016 in revisions 1 and 2, moved by damaged columns"
+  }
+ ],
+ "not_measured": "No control repeats the whole chain from the choice of the survey to the three seasons, so no false-alarm rate for the whole search is claimed."
+}

@@ -1,0 +1,407 @@
+{
+ "source": "JPL Horizons API, 2015 GD59, orbit solution JPL#2, DE441",
+ "fetched": "2026-12-24",
+ "utc_to_tdb": "leap seconds of the date (gd59/times.py): 67.184 s in April 2015, 68.184 s in 2016, 69.184 s since 2017. The row 2015 was asked again on 24 December 2026; revision 3 had used 68.184 s for it. All other rows are unchanged",
+ "epochs": [
+  {
+   "name": "2016 Feb and Mar",
+   "mjd_utc": 57432.33187546098,
+   "mjd_tdb": 57432.33266462758,
+   "centre": "568@399",
+   "observer_to_target_au": [
+    -42.20617925581286,
+    -21.28088803941696,
+    -7.63437925056805
+   ],
+   "relative_velocity_au_per_day": [
+    0.01142714164322088,
+    0.01110997384186603,
+    0.004663909928643714
+   ],
+   "light_time_day": 0.2765334527539416,
+   "range_au": 47.88028309922061,
+   "sun_to_target_au": [
+    -43.01340896115578,
+    -20.75905047780057,
+    -7.40815319829878
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001001211197924352,
+    -0.001934798899438534,
+    -0.0009570867379076462
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: Mauna Kea",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "2016 Apr and May",
+   "mjd_utc": 57493.61381069596,
+   "mjd_tdb": 57493.6145998626,
+   "centre": "568@399",
+   "observer_to_target_au": [
+    -42.0486802277585,
+    -20.47621606409819,
+    -7.292840455470956
+   ],
+   "relative_velocity_au_per_day": [
+    -0.006467069379137179,
+    0.01233281093382459,
+    0.005227747788130996
+   ],
+   "light_time_day": 0.2733811238975096,
+   "range_au": 47.33447427730528,
+   "sun_to_target_au": [
+    -42.95181888592534,
+    -20.87752233666721,
+    -7.466772101417811
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001008721615833454,
+    -0.001931455348483892,
+    -0.0009559036323937418
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: Mauna Kea",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "2016 May to Jul",
+   "mjd_utc": 57550.28321579218,
+   "mjd_tdb": 57550.28400495881,
+   "centre": "568@399",
+   "observer_to_target_au": [
+    -42.72782855443739,
+    -20.06783731488823,
+    -7.122517458321787
+   ],
+   "relative_velocity_au_per_day": [
+    -0.01579015029711961,
+    0.0009415374491730234,
+    0.0001919500164370432
+   ],
+   "light_time_day": 0.2757237340421921,
+   "range_au": 47.74008465030529,
+   "sun_to_target_au": [
+    -42.89446170339515,
+    -20.98688439768885,
+    -7.520909255109523
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001015633333777122,
+    -0.001928352920725178,
+    -0.0009548050385712043
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: Mauna Kea",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "Hubble 2020",
+   "mjd_utc": 59001.569254894726,
+   "mjd_tdb": 59001.570055635646,
+   "centre": "500@-48",
+   "observer_to_target_au": [
+    -40.96982102661456,
+    -22.83872741544697,
+    -8.500629327297235
+   ],
+   "relative_velocity_au_per_day": [
+    -0.01711116193443434,
+    0.006532922524221395,
+    0.003186419878945966
+   ],
+   "light_time_day": 0.2753168691408355,
+   "range_au": 47.66963817641187,
+   "sun_to_target_au": [
+    -41.29596688332264,
+    -23.71980871618873,
+    -8.88255565447991
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001182796774964812,
+    -0.001833711244629348,
+    -0.0009196759859655479
+   ],
+   "header": [
+    "Center body name: Hubble Space Telescope (spacecraft) (-48) {source: HST}",
+    "Center-site name: BODY CENTER",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "CFHT 2023",
+   "mjd_utc": 60050.42113025596,
+   "mjd_tdb": 60050.4219309967,
+   "centre": "568@399",
+   "observer_to_target_au": [
+    -39.09846479472829,
+    -25.20312992624699,
+    -9.658309226347036
+   ],
+   "relative_velocity_au_per_day": [
+    -0.006022148942744899,
+    0.01274771589547889,
+    0.005295512026628351
+   ],
+   "light_time_day": 0.2743930855523301,
+   "range_au": 47.5096900063096,
+   "sun_to_target_au": [
+    -40.00153408536917,
+    -25.60452343556477,
+    -9.832281291096082
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001283443398890361,
+    -0.001761931880366681,
+    -0.0008919667082497513
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: Mauna Kea",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "2015",
+   "mjd_utc": 57135.82833085315,
+   "mjd_tdb": 57135.829108445905,
+   "centre": "568@399",
+   "observer_to_target_au": [
+    -42.46289953422414,
+    -19.67886807909954,
+    -6.905014400298607
+   ],
+   "relative_velocity_au_per_day": [
+    -0.008191649091763424,
+    0.01107603472741605,
+    0.004793679156852187
+   ],
+   "light_time_day": 0.2732274915059364,
+   "range_au": 47.30787365329948,
+   "sun_to_target_au": [
+    -43.30487828562563,
+    -20.18313039229072,
+    -7.12359684291157
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.0009648762920875722,
+    -0.001949879751930292,
+    -0.0009622991622031792
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: Mauna Kea",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "DECam 2018",
+   "mjd_utc": 58286.63911050167,
+   "mjd_tdb": 58286.639911242295,
+   "centre": "W84@399",
+   "observer_to_target_au": [
+    -42.0454758978838,
+    -21.46081398549106,
+    -7.815015131085689
+   ],
+   "relative_velocity_au_per_day": [
+    -0.0155763846587768,
+    -0.0008654040447507442,
+    -0.0004539205634367065
+   ],
+   "light_time_day": 0.2763489286564003,
+   "range_au": 47.84833374213228,
+   "sun_to_target_au": [
+    -42.113846387251,
+    -22.39081951553572,
+    -8.218210764004532
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001103886015844997,
+    -0.001883523227531636,
+    -0.0009385081532547189
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: Cerro Tololo-DECam",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "2027 May 1",
+   "mjd_utc": 61526.0,
+   "mjd_tdb": 61526.000800740905,
+   "centre": "500@399",
+   "observer_to_target_au": [
+    -37.2309382072784,
+    -27.54354415010646,
+    -10.86519556844473
+   ],
+   "relative_velocity_au_per_day": [
+    -0.009354384805675223,
+    0.0104797061344264,
+    0.004410861920578052
+   ],
+   "light_time_day": 0.2747375922005223,
+   "range_au": 47.56933948336467,
+   "sun_to_target_au": [
+    -38.00223279151536,
+    -28.13810014211915,
+    -11.12291879469697
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.00143014324347523,
+    -0.001670786788310703,
+    -0.0008567955488330985
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "2028 May 1",
+   "mjd_utc": 61892.0,
+   "mjd_tdb": 61892.000800740905,
+   "centre": "500@399",
+   "observer_to_target_au": [
+    -36.70854274644488,
+    -28.14138639225492,
+    -11.17305472258644
+   ],
+   "relative_velocity_au_per_day": [
+    -0.009489455890474905,
+    0.0103683385380638,
+    0.004360185391066466
+   ],
+   "light_time_day": 0.2748255920363885,
+   "range_au": 47.58457618262111,
+   "sun_to_target_au": [
+    -37.47174225529987,
+    -28.74495306672593,
+    -11.43468128300293
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001468810846589647,
+    -0.001645090962233045,
+    -0.0008467104599299901
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  },
+  {
+   "name": "CFHT 2016 season",
+   "mjd_utc": 57502.065412381686,
+   "mjd_tdb": 57502.06620154856,
+   "centre": "568@399",
+   "observer_to_target_au": [
+    -42.11035028097771,
+    -20.37669076979418,
+    -7.250658071073866
+   ],
+   "relative_velocity_au_per_day": [
+    -0.008097495714575992,
+    0.01115483704730086,
+    0.004735341610414334
+   ],
+   "light_time_day": 0.2734122795728067,
+   "range_au": 47.33986871526032,
+   "sun_to_target_au": [
+    -42.94328924094695,
+    -20.8938442192653,
+    -7.474850299783388
+   ],
+   "sun_to_target_velocity_au_per_day": [
+    0.001009754001993548,
+    -0.001930993966904399,
+    -0.0009557405271526915
+   ],
+   "header": [
+    "Center body name: Earth (399)                     {source: DE441}",
+    "Center-site name: Mauna Kea",
+    "Output type     : LT CORRECTED cartesian states",
+    "Center body name: Sun (10)                        {source: DE441}",
+    "Center-site name: BODY CENTER",
+    "Output type     : GEOMETRIC cartesian states"
+   ],
+   "solution": [
+    "Rec #:50186968 (+COV) Soln.date: 2021-Apr-15_13:31:22     # obs: 23 (2015-2017)",
+    "1: soln ref.= JPL#2, OCC=6"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "programme": 15648,
+ "queried": "MAST, 24 December 2026",
+ "archive": {
+  "exposures": 1696,
+  "target_names": 205,
+  "per_filter": {
+   "F814W": 848,
+   "F606W": 848
+  }
+ },
+ "run_03": {
+  "exposures": 1672,
+  "names": 202,
+  "target_found_sn_8_or_more": 190,
+  "target_also_moved_more_than_4_px": 171,
+  "why_three_names_were_missed": "the name match between the archive and the list of targets failed for them"
+ },
+ "added_in_revision_3": {
+  "2004 VB131": {
+   "exposures": 8,
+   "target_sn": 83.56790898518894,
+   "target_found": true,
+   "mag": {
+    "F814W": 22.722834054932594,
+    "F606W": 23.296529225795105
+   },
+   "sky_motion_px": 21.360033525150513,
+   "peaks_above_5": 0,
+   "top": [],
+   "stage1": 0,
+   "stage2": []
+  },
+  "2001 FL193": {
+   "exposures": 8,
+   "target_sn": 33.512970850129776,
+   "target_found": true,
+   "mag": {
+    "F814W": 22.583766165935135,
+    "F606W": 22.540358337218613
+   },
+   "sky_motion_px": 3.070329500164843,
+   "peaks_above_5": 51,
+   "top": [
+    {
+     "dx": 69,
+     "dy": 38,
+     "r": 3.1232711805756654,
+     "sn": 26.6484853625688,
+     "alt": 67.0431173553003,
+     "det": 74.40579550308998
+    },
+    {
+     "dx": 7,
+     "dy": 8,
+     "r": 0.4214810202678954,
+     "sn": 23.97681981203207,
+     "alt": 60.737479470765535,
+     "det": 80.98728012785631
+    },
+    {
+     "dx": 67,
+     "dy": -50,
+     "r": 3.3147159735871172,
+     "sn": 22.537341564010102,
+     "alt": 41.50399375732537,
+     "det": 46.638459061536864
+    }
+   ],
+   "stage1": 0,
+   "stage2": []
+  },
+  "2004 VA131": {
+   "exposures": 8,
+   "target_sn": 3.6411512244765043,
+   "target_found": false,
+   "mag": {
+    "F814W": 24.914348902992106,
+    "F606W": 25.337087358890297
+   },
+   "sky_motion_px": 18.305954498408973,
+   "peaks_above_5": 50,
+   "top": [
+    {
+     "dx": -23,
+     "dy": -45,
+     "r": 2.0037514287290543,
+     "sn": 8.287906917890908,
+     "alt": 20.900976332566266,
+     "det": 13.009085373647968
+    },
+    {
+     "dx": -23,
+     "dy": -28,
+     "r": 1.436698907806121,
+     "sn": 7.356012065708318,
+     "alt": 6.480459223922163,
+     "det": 15.972399946718001
+    },
+    {
+     "dx": -23,
+     "dy": -23,
+     "r": 1.2896629767184138,
+     "sn": 7.294569171416386,
+     "alt": 6.602520285445501,
+     "det": 11.082901566945885
+    }
+   ],
+   "stage1": 0,
+   "stage2": []
+  }
+ },
+ "totals": {
+  "names": 205,
+  "target_found": 192,
+  "testable": 172
+ },
+ "result": "No new object passes. 2004 VB131 is a known close pair and has no other source above S/N 5. 2001 FL193 moved only 3.1 px against the sky, too little for the rule, which needs more than 4 px. 2004 VA131 was not found in its images (S/N 3.6). The statement on the search does not change: four objects pass, three of them known pairs.",
+ "rule": "unchanged code and limits of run 03 (code_run03/); testable means target at S/N 8 or more and more than 4 px of motion against the sky"
+}

@@ -1,0 +1,9 @@
+{
+ "versions": {
+  "python": "3.12.0",
+  "numpy": "2.3.5",
+  "scipy": "1.18.0",
+  "matplotlib": "3.10.8"
+ },
+ "digits_sha256": "4f8b526953fe09f2fc5444d3fa7901b2e39ebceebcefb06055a283b943b1d941"
+}

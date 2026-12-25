@@ -1,0 +1,252 @@
+{
+ "source": "run 03, angle W9: Hubble WFC3/UVIS programme 15648, unresolved companions at 1 to 6 arcsec that move with the target",
+ "targets": 202,
+ "exposures": 1672,
+ "stage2_entries": [
+  "(455206) 2001 FE193",
+  "(525462) 2005 EO304",
+  "2004 PW117",
+  "2005 BW49",
+  "2006 CH69",
+  "2007 CS79",
+  "2007 DS101",
+  "2013 GB138",
+  "2015 GD59"
+ ],
+ "passed_both_stages": [
+  "(612575) 2006 CH69",
+  "2004 PW117",
+  "(525462) 2005 EO304",
+  "2015 GD59"
+ ],
+ "passed_note": "the first three are known pairs",
+ "injections": 1184,
+ "recovered": 477,
+ "completeness": [
+  {
+   "ratio": [
+    0,
+    0.06
+   ],
+   "sep_arcsec": [
+    1,
+    2.5
+   ],
+   "injected": 143,
+   "recovered": 4
+  },
+  {
+   "ratio": [
+    0,
+    0.06
+   ],
+   "sep_arcsec": [
+    2.5,
+    4
+   ],
+   "injected": 119,
+   "recovered": 2
+  },
+  {
+   "ratio": [
+    0,
+    0.06
+   ],
+   "sep_arcsec": [
+    4,
+    6
+   ],
+   "injected": 133,
+   "recovered": 4
+  },
+  {
+   "ratio": [
+    0.06,
+    0.1
+   ],
+   "sep_arcsec": [
+    1,
+    2.5
+   ],
+   "injected": 39,
+   "recovered": 10
+  },
+  {
+   "ratio": [
+    0.06,
+    0.1
+   ],
+   "sep_arcsec": [
+    2.5,
+    4
+   ],
+   "injected": 52,
+   "recovered": 19
+  },
+  {
+   "ratio": [
+    0.06,
+    0.1
+   ],
+   "sep_arcsec": [
+    4,
+    6
+   ],
+   "injected": 43,
+   "recovered": 10
+  },
+  {
+   "ratio": [
+    0.1,
+    0.18
+   ],
+   "sep_arcsec": [
+    1,
+    2.5
+   ],
+   "injected": 49,
+   "recovered": 14
+  },
+  {
+   "ratio": [
+    0.1,
+    0.18
+   ],
+   "sep_arcsec": [
+    2.5,
+    4
+   ],
+   "injected": 48,
+   "recovered": 33
+  },
+  {
+   "ratio": [
+    0.1,
+    0.18
+   ],
+   "sep_arcsec": [
+    4,
+    6
+   ],
+   "injected": 44,
+   "recovered": 25
+  },
+  {
+   "ratio": [
+    0.18,
+    0.3
+   ],
+   "sep_arcsec": [
+    1,
+    2.5
+   ],
+   "injected": 32,
+   "recovered": 24
+  },
+  {
+   "ratio": [
+    0.18,
+    0.3
+   ],
+   "sep_arcsec": [
+    2.5,
+    4
+   ],
+   "injected": 29,
+   "recovered": 19
+  },
+  {
+   "ratio": [
+    0.18,
+    0.3
+   ],
+   "sep_arcsec": [
+    4,
+    6
+   ],
+   "injected": 31,
+   "recovered": 20
+  },
+  {
+   "ratio": [
+    0.3,
+    0.5
+   ],
+   "sep_arcsec": [
+    1,
+    2.5
+   ],
+   "injected": 59,
+   "recovered": 48
+  },
+  {
+   "ratio": [
+    0.3,
+    0.5
+   ],
+   "sep_arcsec": [
+    2.5,
+    4
+   ],
+   "injected": 51,
+   "recovered": 41
+  },
+  {
+   "ratio": [
+    0.3,
+    0.5
+   ],
+   "sep_arcsec": [
+    4,
+    6
+   ],
+   "injected": 34,
+   "recovered": 25
+  },
+  {
+   "ratio": [
+    0.5,
+    1.01
+   ],
+   "sep_arcsec": [
+    1,
+    2.5
+   ],
+   "injected": 71,
+   "recovered": 58
+  },
+  {
+   "ratio": [
+    0.5,
+    1.01
+   ],
+   "sep_arcsec": [
+    2.5,
+    4
+   ],
+   "injected": 54,
+   "recovered": 43
+  },
+  {
+   "ratio": [
+    0.5,
+    1.01
+   ],
+   "sep_arcsec": [
+    4,
+    6
+   ],
+   "injected": 60,
+   "recovered": 39
+  }
+ ],
+ "null_fields": 804,
+ "null_objects": 134,
+ "null_passes": 11,
+ "sha256": {
+  "wide_15648.json": "aa3c5c86a55cfc02daebe603dfaff8991cc70cd56fe9e3c8df54ca8ac7a91c35",
+  "stage2_15648.json": "06f2de9a051df14168bc2b9675c0e7c38611f2024ae9913f96f5a83f142f1668",
+  "inj_15648.json": "6cd517475412b655727dc2dc9dc26f1050a6407f2764bab87f83a815b7a7caab",
+  "null_15648.json": "105c6635670573444b9b74e45f818c5ee17ce6ce3f17ceedba94a1437e5bf347"
+ }
+}
